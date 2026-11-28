@@ -1,41 +1,48 @@
 {
-  "generated_at": "2026-11-27T20:42:58.166001+00:00",
+  "generated_at": "2026-11-28T19:35:01.322151+00:00",
   "sections": {
     "global": [
       {
-        "title": "Sánchez Seeks Unlikely Win With Plea for Spaniards to Go Vote",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-27/sanchez-seeks-unlikely-win-with-plea-for-spaniards-to-go-vote",
+        "title": "Busiest Weekend For Holiday Shopping",
+        "link": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
         "image": null,
         "source": "Bloomberg Markets",
-        "published": "2026-11-27T20:24:01+00:00"
+        "published": "2026-11-28T16:16:58+00:00"
       },
       {
-        "title": "Gold Rises as Rebound in Tech Stocks Helps Revive Risk Appetite",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-26/gold-steadies-as-fed-rate-path-and-ai-stocks-frame-volatile-week",
+        "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
         "image": null,
         "source": "Bloomberg Markets",
-        "published": "2026-11-26T23:53:35+00:00"
+        "published": "2026-11-28T14:39:36+00:00"
       },
       {
-        "title": "‘Dollar Storm:’ Greenback on Track for Longest Winning Run Since 2024",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-26/-dollar-storm-greenback-on-track-for-longest-winning-run-since-2024",
+        "title": "Travel Demand Holds Despite Higher Prices",
+        "link": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
         "image": null,
         "source": "Bloomberg Markets",
-        "published": "2026-11-26T23:44:27+00:00"
+        "published": "2026-11-28T14:08:59+00:00"
       },
       {
-        "title": "Latest Oil Market News and Analysis for Nov. 27",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-26/latest-oil-market-news-and-analysis-for-nov-27",
+        "title": "Higher Prices Test Holiday Shoppers",
+        "link": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
         "image": null,
         "source": "Bloomberg Markets",
-        "published": "2026-11-26T23:05:38+00:00"
+        "published": "2026-11-28T13:04:58+00:00"
       },
       {
-        "title": "S&P 500 Has Best Week Since April 2025 on AI Rally: Markets Wrap",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-26/asian-stock-futures-signal-gains-oil-climbs-again-markets-wrap",
+        "title": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
         "image": null,
         "source": "Bloomberg Markets",
-        "published": "2026-11-26T21:59:57+00:00"
+        "published": "2026-11-28T11:56:38+00:00"
+      },
+      {
+        "title": "Modi Nears Majority Needed to Increase India’s Parliament Seats",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats",
+        "image": null,
+        "source": "Bloomberg Markets",
+        "published": "2026-11-28T10:17:39+00:00"
       },
       {
         "title": "History’s warning lesson for Anthropic",
@@ -57,13 +64,6 @@
         "image": null,
         "source": "The Economist — Finance",
         "published": "2026-11-26T09:45:41+00:00"
-      },
-      {
-        "title": "How Saks Is Reclaiming Luxury as Exemplar Luxury Group",
-        "link": "https://www.bloomberg.com/news/videos/2026-11-25/how-saks-is-reclaiming-luxury-as-exemplar-luxury-group-video",
-        "image": null,
-        "source": "Bloomberg Markets",
-        "published": "2026-11-25T23:18:01+00:00"
       },
       {
         "title": "Can America’s government afford “affordability”?",
@@ -89,53 +89,53 @@
     ],
     "wallstreet": [
       {
-        "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-        "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-        "image": "https://images.mktw.net/im-70107432",
+        "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+        "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+        "image": "https://images.mktw.net/im-13717696",
         "source": "MarketWatch Top Stories",
-        "published": "2026-11-27T20:16:00+00:00"
-      },
-      {
-        "title": "Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest",
-        "link": "https://www.marketwatch.com/story/coming-next-year-medicare-advantage-plans-without-drug-coverage-for-almost-640-000-people-and-fewer-choices-for-the-rest-25242d69?mod=mw_rss_topstories",
-        "image": "https://images.mktw.net/im-30802072",
-        "source": "MarketWatch Top Stories",
-        "published": "2026-11-27T19:55:00+00:00"
-      },
-      {
-        "title": "The warnings behind this week’s stock-market rally",
-        "link": "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c?mod=mw_rss_topstories",
-        "image": "https://images.mktw.net/im-85185426",
-        "source": "MarketWatch Top Stories",
-        "published": "2026-11-27T18:40:00+00:00"
-      },
-      {
-        "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-        "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-        "image": "https://images.mktw.net/im-71398430",
-        "source": "MarketWatch Top Stories",
-        "published": "2026-11-27T17:31:00+00:00"
-      },
-      {
-        "title": "12 days of sardines and Croc charms: Are Advent calendars getting out of control?",
-        "link": "https://www.marketwatch.com/story/12-days-of-sardines-and-croc-charms-are-advent-calendars-getting-out-of-control-81f24548?mod=mw_rss_topstories",
-        "image": "https://images.mktw.net/im-44503864",
-        "source": "MarketWatch Top Stories",
-        "published": "2026-11-27T17:04:00+00:00"
+        "published": "2026-11-28T18:15:00+00:00"
       },
       {
         "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
         "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
         "image": "https://images.mktw.net/im-83830528",
         "source": "MarketWatch Top Stories",
-        "published": "2026-11-27T16:00:00+00:00"
+        "published": "2026-11-28T18:03:00+00:00"
+      },
+      {
+        "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+        "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+        "image": "https://images.mktw.net/im-58425830",
+        "source": "MarketWatch Top Stories",
+        "published": "2026-11-28T16:00:00+00:00"
+      },
+      {
+        "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+        "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+        "image": "https://images.mktw.net/im-86538053",
+        "source": "MarketWatch Top Stories",
+        "published": "2026-11-28T15:30:00+00:00"
+      },
+      {
+        "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+        "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+        "image": "https://images.mktw.net/im-34995811",
+        "source": "MarketWatch Top Stories",
+        "published": "2026-11-28T15:00:00+00:00"
+      },
+      {
+        "title": "What’s the most tax-efficient way to donate to charity?",
+        "link": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
+        "image": "https://images.mktw.net/im-62972885",
+        "source": "MarketWatch Top Stories",
+        "published": "2026-11-28T14:27:00+00:00"
       },
       {
         "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
         "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
         "image": null,
         "source": "CNBC Top News",
-        "published": "2026-11-27T11:00:01+00:00"
+        "published": "2026-11-27T22:00:57+00:00"
       },
       {
         "title": "Microdrama apps chase profits as Hollywood moves into short-form, vertical video",
@@ -217,46 +217,46 @@
     ],
     "fintech": [
       {
-        "title": "Los Angeles Angels’ No. 1 Prospect Poised To Make MLB History In 2027",
-        "link": "https://www.forbes.com/sites/chuckmurr/2026/11/27/los-angeles-angels-no-1-prospect-poised-to-make-mlb-history-in-2027/",
-        "image": "https://imageio.forbes.com/specials-images/imageserve/6b09b2a9b1dfce029c3b2864/0x0.jpg?width=960&precrop=2733%2C1850%2Cx203%2Cy41",
+        "title": "Report: Bureau Of Prisons Got Billions But Problems Persist",
+        "link": "https://www.forbes.com/sites/walterpavlo/2026/11/28/report-bureau-of-prisons-got-billions-but-problems-persist/",
+        "image": "https://imageio.forbes.com/specials-images/imageserve/6a8dd2544b49335662d014a4/0x0.jpg",
         "source": "Forbes Business",
-        "published": "2026-11-27T19:56:33+00:00"
+        "published": "2026-11-28T18:08:14+00:00"
       },
       {
-        "title": "The Strange Backlash Against ‘GTA 6,’ Explained",
-        "link": "https://www.forbes.com/sites/danidiplacido/2026/11/27/the-strange-backlash-against-gta-6-explained/",
-        "image": "https://imageio.forbes.com/specials-images/imageserve/6b09beb8a8a67864418b2232/0x0.jpg?width=960&precrop=874%2C638%2Cx20%2Cy24",
+        "title": "Netflix’s Best New Movie Has A 90% Rotten Tomatoes Audience Score",
+        "link": "https://www.forbes.com/sites/paultassi/2026/11/28/netflixs-best-new-movie-has-a-90-rotten-tomatoes-audience-score/",
+        "image": "https://imageio.forbes.com/specials-images/imageserve/6b0b03a59eeb933f3b023b21/0x0.jpg",
         "source": "Forbes Business",
-        "published": "2026-11-27T19:19:27+00:00"
+        "published": "2026-11-28T16:42:37+00:00"
       },
       {
-        "title": "Jackson Koivun Wins The 2026 Skins Game",
-        "link": "https://www.forbes.com/sites/jeffhartman/2026/11/27/jackson-koivun-wins-the-2026-skins-game/",
-        "image": "https://imageio.forbes.com/specials-images/imageserve/6b09cbba37b8aaa5665de4d8/0x0.jpg",
+        "title": "Why Gasoline Prices Are Falling So Fast",
+        "link": "https://www.forbes.com/sites/rrapier/2026/11/28/why-gasoline-prices-are-falling-so-fast/",
+        "image": "https://imageio.forbes.com/specials-images/imageserve/6b0af13c478b19d8ae0362d5/0x0.jpg?width=960",
         "source": "Forbes Business",
-        "published": "2026-11-27T19:00:30+00:00"
+        "published": "2026-11-28T15:47:20+00:00"
       },
       {
-        "title": "Anthropic Surges 11% In Best Day Since IPO Boom",
-        "link": "https://www.forbes.com/sites/saradorn/2026/11/27/anthropic-surges-11-in-best-day-since-ipo-boom/",
-        "image": "https://imageio.forbes.com/specials-images/imageserve/6b09cea613a64781f7c606bf/0x0.jpg?width=960",
+        "title": "NYT ‘Connections’ #1267 Hints And Answers For Sunday, November 29",
+        "link": "https://www.forbes.com/sites/erikkain/2026/11/28/nyt-connections-1267-hints-and-answers-for-sunday-november-29/",
+        "image": "https://imageio.forbes.com/specials-images/imageserve/6897b0fa9d5fa5836ab3a53d/0x0.jpg?width=960",
         "source": "Forbes Business",
-        "published": "2026-11-27T18:44:57+00:00"
+        "published": "2026-11-28T15:12:24+00:00"
       },
       {
-        "title": "The Best Black Friday Deals On HBO Max, Peacock, Hulu, Disney+ And Other Streaming Services",
-        "link": "https://www.forbes.com/sites/erikkain/2026/11/27/best-black-friday-streaming-deals-2026/",
-        "image": "https://imageio.forbes.com/specials-images/imageserve/6b09cac053a294df7cc1f4f9/0x0.jpg",
+        "title": "‘The Hunchback, Soul Of Paris’: All Stone, No Soul",
+        "link": "https://www.forbes.com/sites/rickellis/2026/11/28/the-hunchback-soul-of-paris-all-stone-no-soul/",
+        "image": "https://imageio.forbes.com/specials-images/imageserve/6b0adcf4d353258ef1020c8b/0x0.jpg",
         "source": "Forbes Business",
-        "published": "2026-11-27T18:44:13+00:00"
+        "published": "2026-11-28T13:59:59+00:00"
       },
       {
-        "title": "Small Business Saturday Means Big Business For Main Street",
-        "link": "https://www.forbes.com/sites/pamdanziger/2026/11/27/small-business-saturday-means-big-business-for-main-street/",
-        "image": "https://imageio.forbes.com/specials-images/imageserve/6b09b9f25a616aee066d3354/0x0.jpg",
+        "title": "WWE Survivor Series WarGames 2026 Preview And Predictions",
+        "link": "https://www.forbes.com/sites/blakeoestriecher/2026/11/28/wwe-survivor-series-wargames-2026-preview-and-predictions/",
+        "image": "https://imageio.forbes.com/specials-images/imageserve/6af72a9a676c12fcb61c383d/0x0.jpg",
         "source": "Forbes Business",
-        "published": "2026-11-27T18:12:56+00:00"
+        "published": "2026-11-28T13:00:00+00:00"
       },
       {
         "title": "Banks Embrace AI but Lag on Governance",
@@ -303,53 +303,109 @@
     ],
     "mexico": [
       {
-        "title": "Se le acabaron los ‘saltos’: Detienen a ‘La Rana’, operador de célula del CJNG dedicada a homicidios",
-        "link": "https://www.elfinanciero.com.mx/nacional/2026/11/27/se-le-acabaron-los-saltos-detienen-a-la-rana-operador-de-celula-del-cjng-dedicada-a-homicidios/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/d0_CFI6osAdvID6MvciYfJ6XCRw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/A6GBREBY35GGLIIFWNGTKSSGEM.jpeg",
+        "title": "Iluminan como un láser: Así son y trabajan las balas trazadoras que usaron contra ‘El Chapo Isidro’",
+        "link": "https://www.elfinanciero.com.mx/nacional/2026/11/28/iluminan-como-un-laser-asi-son-y-trabajan-las-balas-trazadoras-que-usaron-contra-el-chapo-isidro/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ldJtHt-PYayC16XhE7GGVZJ4wdE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/6SXS2CPWIJGO3CPA2VHZRHDRJQ.png",
         "source": "El Financiero",
-        "published": "2026-11-27T20:32:08+00:00"
+        "published": "2026-11-28T19:20:08+00:00"
+      },
+      {
+        "title": "(VIDEOS) Sismo de magnitud 5.0 sacude Los Ángeles; descartan alerta de tsunami",
+        "link": "https://www.elfinanciero.com.mx/mundo/2026/11/28/videos-sismo-de-magnitud-50-sacude-los-angeles-descartan-alerta-de-tsunami/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/lpL_quY7FbSOtcXTlJAbdvIYSOY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/DLGRF3GOHVAJDB6M6NABF66HV4.png",
+        "source": "El Financiero",
+        "published": "2026-11-28T19:15:16+00:00"
+      },
+      {
+        "title": "Qualy del GP de Qatar 2026 EN VIVO: Minuto a minuto de la clasificación de ‘Checo’ Pérez",
+        "link": "https://www.elfinanciero.com.mx/deportes/2026/11/28/resultados-qualy-gp-qatar-2026-parrilla-de-salida-checo-perez/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/44GCsWtdgcx7D4kphVfACdhh9Tk=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/GCE2S5TOANEDVDDQSINKBIMVAM.jpg",
+        "source": "El Financiero",
+        "published": "2026-11-28T19:09:05+00:00"
+      },
+      {
+        "title": "El ‘problema del pavo’ de Wall Street: ¿Por qué es un riesgo apostar demasiado al auge de la IA?",
+        "link": "https://www.elfinanciero.com.mx/mercados/2026/11/28/el-problema-del-pavo-de-wall-street-por-que-es-un-riesgo-apostar-demasiado-al-auge-de-la-ia/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/r8_F9ME6FTP1hebh1rWSzFwKfHA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TZO62D5LJJFF3HWKRIQJSDIZ64.jpg",
+        "source": "El Financiero",
+        "published": "2026-11-28T18:56:07+00:00"
+      },
+      {
+        "title": "De portero a cantante: La historia de Jakson Follmann, quien sobrevivió al accidente aéreo del Chapecoense",
+        "link": "https://www.elfinanciero.com.mx/deportes/2026/11/28/la-historia-de-jakson-follmann-el-portero-que-sobrevivio-al-accidente-aereo-del-chapecoense/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Z5PZB-LO9-mqekPcCa6hfS-9bt8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ORIBHW2MJRGYJC2PARTCTGWCOQ.png",
+        "source": "El Financiero",
+        "published": "2026-11-28T18:32:12+00:00"
+      },
+      {
+        "title": "Cinépolis lanzó promoción de palomitas y usuarios llevaron hasta un tinaco a la dulcería para aprovecharla",
+        "link": "https://expansion.mx/mercadotecnia/2026/11/28/cinepolis-promocion-palomitas-trae-tu-canasta",
+        "image": "https://cdn-3.expansion.mx/dims4/default/9b966d6/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fa8%2F7f%2F28a8936c4c138be2e44ddb0bf839%2Fcinepolis-palomitas-trae-tu-canasta-collage.jpg",
+        "source": "Expansión",
+        "published": "2026-11-28T18:30:15+00:00"
+      },
+      {
+        "title": "Primera tormenta invernal en México: Así estará la temporada de frentes fríos este fin de año",
+        "link": "https://www.elfinanciero.com.mx/estados/2026/11/28/primera-tormenta-invernal-en-mexico-asi-estara-la-temporada-de-frentes-frios-este-fin-de-ano/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/U0Dfu8Wfv37LEYr8H4VoCF4GWUY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/2KCFPV5W4ZEFZJP5JBVBZ7IQUQ.jpg",
+        "source": "El Financiero",
+        "published": "2026-11-28T18:24:05+00:00"
+      },
+      {
+        "title": "EU ofrece acuerdo a Caro Quintero: ¿Cuándo iniciaría el juicio del narcotraficante si no acepta?",
+        "link": "https://www.elfinanciero.com.mx/mundo/2026/11/28/eu-ofrece-acuerdo-a-caro-quintero-cuando-iniciaria-el-juicio-del-narcotraficante-si-no-acepta/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/hBl_0pDXLRye6eS3u0oUshAI878=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XXEZ4LC3QJGOBKU3HALYMOXIZ4.jpeg",
+        "source": "El Financiero",
+        "published": "2026-11-28T18:16:51+00:00"
+      },
+      {
+        "title": "América vs. Monterrey EN VIVO HOY: ¿Dónde y a qué hora ver los partidos de vuelta de cuartos de la Liga MX?",
+        "link": "https://www.elfinanciero.com.mx/deportes/2026/11/28/liga-mx-en-vivo-resultados-de-los-partidos-de-vuelta-de-cuartos-america-monterrey-toluca-atlas/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/4tyFSCeFW-ZPfgUNU-cTG5oGhl4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/UCO5RQFFFFA7TCGYDLCIW5RBIY.jpg",
+        "source": "El Financiero",
+        "published": "2026-11-28T17:55:15+00:00"
+      },
+      {
+        "title": "Me llevé la Huawei MatePad Pro de viaje y descubrí qué le falta para reemplazar una laptop",
+        "link": "https://expansion.mx/tecnologia/2026/11/28/huawei-matepad-pro-12-resena-ventajas-desventajas",
+        "image": "https://cdn-3.expansion.mx/dims4/default/9b015b9/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ff9%2F1b%2F7cc4f6614006886a543b7e1488a4%2Ftableta-huawei-en-composicion-dividida.png",
+        "source": "Expansión",
+        "published": "2026-11-28T13:00:33+00:00"
+      },
+      {
+        "title": "Hacienda cobrará 6.70 pesos de IEPS a gasolina Magna; va por su segunda semana sin subsidio",
+        "link": "https://expansion.mx/economia/2026/11/27/gasolina-magna-premium-diesel-hacienda-subsidio-ieps",
+        "image": "https://cdn-3.expansion.mx/dims4/default/ec2ecb3/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fc7%2F64%2F8a66929a4b0f8890790ce1819002%2F1-gasolina-201706021825010xpa-oxxogasmty-4-2.jpeg",
+        "source": "Expansión",
+        "published": "2026-11-28T00:08:52+00:00"
+      },
+      {
+        "title": "Suzuki resucita al Ignis, pero ahora con motor eléctrico",
+        "link": "https://expansion.mx/empresas/2026/11/27/suzuki-resucita-ignis-electrico-mexico-2027",
+        "image": "https://cdn-3.expansion.mx/dims4/default/157f4c4/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F96%2F94%2F8a317557458c8a43c216835e04e2%2Fsuzuki-ignis-electrico-2027-mexico.png",
+        "source": "Expansión",
+        "published": "2026-11-27T23:09:43+00:00"
+      },
+      {
+        "title": "A los 70 años puedes quedarte sin ahorros en la Afore aunque no los retires: esta es la razón y cómo reclamarlos al IMSS",
+        "link": "https://expansion.mx/finanzas-personales/2026/11/27/afore-ahorros-70-anos-como-recuperar-dinero-imss",
+        "image": "https://cdn-3.expansion.mx/dims4/default/9ac052c/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fa3%2F25%2F0dbb0db6444693994949ed18eed5%2Frecursos-afore.png",
+        "source": "Expansión",
+        "published": "2026-11-27T23:05:46+00:00"
+      },
+      {
+        "title": "El campo mexicano quiere evitar una guerra comercial si EU limita la fresa",
+        "link": "https://expansion.mx/economia/2026/11/27/campo-mexicano-guerra-comercial-si-eu-limita-fresa",
+        "image": "https://cdn-3.expansion.mx/dims4/default/d20a47d/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F33%2Fb3%2F7aeb69674c7f80a5e12ef75ca67d%2Fjulio-berdegue.jpeg",
+        "source": "Expansión",
+        "published": "2026-11-27T21:08:39+00:00"
       },
       {
         "title": "Más vigilancia y menos tiempos de espera motivan a Hacienda a eliminar el efectivo en gasolineras y casetas",
         "link": "https://expansion.mx/economia/2026/11/27/motivos-hacienda-pagos-digitales-gasolineras-casetas",
-        "image": "https://cdn-3.expansion.mx/dims4/default/10626ce/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fa1%2F6e%2Ff64838b64599b478149db514fe0c%2Fistock-1400251044.jpg",
+        "image": "https://cdn-3.expansion.mx/dims4/default/b088613/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F25%2F6a%2F8920e1ef4573810bb52d72156f1c%2Fmotivos-para-eliminar-el-efectivo-en-gasolineras-y-casetas.jpeg",
         "source": "Expansión",
         "published": "2026-11-27T20:30:03+00:00"
-      },
-      {
-        "title": "Influenza aviar AH5N1 en México: Yucatán, en alerta avícola en ocho municipios por segundo brote",
-        "link": "https://www.elfinanciero.com.mx/estados/2026/11/27/influenza-aviar-ah5n1-en-mexico-yucatan-en-alerta-avicola-en-ocho-municipios-por-segundo-brote/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/CG7Y5XCDlUQQVwHN6a91aDEZxsQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/GQODCGZYVJDB5E24GOT2W3P3RQ.jpeg",
-        "source": "El Financiero",
-        "published": "2026-11-27T20:24:26+00:00"
-      },
-      {
-        "title": "Sasha Sokol critica promocionales de la serie ‘Timbiriche’: ‘Exhiben su desprecio por las víctimas’",
-        "link": "https://www.elfinanciero.com.mx/espectaculos/2026/11/27/sasha-sokol-critica-promocionales-de-la-serie-timbiriche/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/k5jT-apcerFBEmi8IHoOMbZlZAY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ZXPFKVDXCJEG7MI3YKXREY5YZ4.jpg",
-        "source": "El Financiero",
-        "published": "2026-11-27T20:16:23+00:00"
-      },
-      {
-        "title": "‘El Cascanueces’ llega a la UNAM: ¿Cuándo y dónde ver el espectáculo navideño?",
-        "link": "https://www.elfinanciero.com.mx/entretenimiento/2026/11/27/el-cascanueces-llega-a-la-unam-cuando-y-donde-ver-el-espectaculo-navideno/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/aXfVu0qWPqXEGOAFONHjz9bLYLk=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QSLWUR7W5JFCBKJIJ635BX3A44.jpg",
-        "source": "El Financiero",
-        "published": "2026-11-27T20:06:43+00:00"
-      },
-      {
-        "title": "Nvidia, en ‘aprietos’: Hallan chips de IA restringidos en centro de datos ligado a Alice Huang",
-        "link": "https://www.elfinanciero.com.mx/tech/2026/11/27/nvidia-en-aprietos-hallan-chips-de-ia-restringidos-en-centro-de-datos-ligado-a-alice-huang/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/azhP7ItSFZruyEDfDS3jGfiptFg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/Q3WSAL3QKRFBRN6DOCOF2SJCCM.jpg",
-        "source": "El Financiero",
-        "published": "2026-11-27T19:59:31+00:00"
-      },
-      {
-        "title": "‘Los nombres que les mandé, ya los conocen’: Periodista revela qué le respondió la DEA por WhatsApp",
-        "link": "https://www.elfinanciero.com.mx/estados/2026/11/27/los-nombres-que-les-mande-ya-los-conocen-periodista-revela-que-le-respondio-la-dea-por-whatsapp/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/re-7fsassG4spn-qsuURmTPvlzI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/R57VVXOH3BBB5JU3FX2WRZPZGY.png",
-        "source": "El Financiero",
-        "published": "2026-11-27T19:56:42+00:00"
       },
       {
         "title": "Aguinaldo del ISSSTE 2026: cuándo cae el depósito y qué pensionados pueden recibirlo",
@@ -357,304 +413,248 @@
         "image": "https://cdn-3.expansion.mx/dims4/default/126c335/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F27%2F85%2Fcaa9c3634b7fa2ae74d10b102876%2Fpago-aguinaldo-issste-pensionados-fecha-2026.jpg",
         "source": "Expansión",
         "published": "2026-11-27T19:39:48+00:00"
-      },
-      {
-        "title": "¡Ofertas de ganancias! Wall Street abre con expectativa positiva por Black Friday: ¿Cuánto avanza HOY?",
-        "link": "https://www.elfinanciero.com.mx/mercados/2026/11/27/bmv-wall-street-hoy-27-de-noviembre-de-2026/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/m-aFenB6QDUZYqsrxs2xbJ7mb1Y=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/FMXCAF2S5NCHJHIN7DZVMVFMXE.jpg",
-        "source": "El Financiero",
-        "published": "2026-11-27T19:34:01+00:00"
-      },
-      {
-        "title": "¿Por qué es tan improbable que vuelva a nevar en la CDMX como ocurrió en 1967?",
-        "link": "https://expansion.mx/tendencias/2026/11/27/por-que-no-vuelve-a-nevar-en-cdmx-nevada-1967",
-        "image": "https://cdn-3.expansion.mx/dims4/default/3ba10c8/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F7f%2F70%2Fd90de7234f95a59089604b07debb%2Ffrio-cdmx.png",
-        "source": "Expansión",
-        "published": "2026-11-27T19:27:37+00:00"
-      },
-      {
-        "title": "Tendencias globales que perfilan el futuro de las inversiones en México",
-        "link": "https://expansion.mx/economia/2026/11/27/tendencias-globales-que-perfilan-el-futuro-de-las-inversiones-en-mexico",
-        "image": "https://cdn-3.expansion.mx/dims4/default/aa4cde0/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb4%2F6c%2F355f6c9c440bb379dd272ef0bcd5%2Ftendencias-globales-inversiones-hsbc.jpg",
-        "source": "Expansión",
-        "published": "2026-11-27T19:14:44+00:00"
-      },
-      {
-        "title": "Las lluvias más fuertes del año y el frío intenso amenazan la CDMX EN VIVO: Sigue cómo va el mal tiempo",
-        "link": "https://www.elfinanciero.com.mx/cdmx/2026/11/27/las-lluvias-mas-fuertes-del-ano-y-el-frio-intenso-amenazan-la-cdmx-en-vivo-sigue-como-va-el-mal-tiempo/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/IMtP__WglGf7Cqb2LOKvpz0pN9s=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/SQLMS2GN2ZDCXE2RLPS6EKXIZY.png",
-        "source": "El Financiero",
-        "published": "2026-11-27T19:12:24+00:00"
-      },
-      {
-        "title": "El Diario íntimo del papa Francisco sale a la venta: dónde comprar el libro desde México",
-        "link": "https://expansion.mx/tendencias/2026/11/27/diario-papa-francisco-donde-comprar-mexico",
-        "image": "https://cdn-3.expansion.mx/dims4/default/fd756d2/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F7a%2F4b%2F519aa6a4423a9adae94ecd2415fc%2Fel-diario-del-papa-francisco-que-revela-como-fue-estar-al-frente-del-vaticano.jpg",
-        "source": "Expansión",
-        "published": "2026-11-27T19:05:33+00:00"
-      },
-      {
-        "title": "Nu bajará los rendimientos de sus cajitas en diciembre, pero hay una forma de conservar el 13%",
-        "link": "https://expansion.mx/economia/2026/11/27/nu-bajara-rendimientos-cajitas-diciembre",
-        "image": "https://cdn-3.expansion.mx/dims4/default/62ad9f6/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fa2%2F7d%2F9d5bdff3422bb5549b01b20e5e3d%2Fnu-baja-sus-rendimientos-de-las-cajitas-esto-pasa-con-la-turbo-congeladas-y-24-7.jpg",
-        "source": "Expansión",
-        "published": "2026-11-27T19:02:45+00:00"
-      },
-      {
-        "title": "¿Recibiste este mensaje? Cuidado: podrían vaciar tu cuenta bancaria",
-        "link": "https://expansion.mx/finanzas-personales/2026/11/27/mensaje-banco-estafa-vaciar-cuenta-banco",
-        "image": "https://cdn-3.expansion.mx/dims4/default/16ce068/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F1c%2F0a%2Fd86473e0498eb7fb7efb189c691e%2Fmensaje-alerta-fraude-robo-bancario.jpg",
-        "source": "Expansión",
-        "published": "2026-11-27T19:02:40+00:00"
-      },
-      {
-        "title": "Ley de Economía Digital: Bancos y empresas alistan campaña nacional para impulsar pagos digitales y reducir comisiones",
-        "link": "https://expansion.mx/economia/2026/11/27/ley-de-economia-digital-bancos-y-empresas-alistan-campana-nacional-para-impulsar-pagos-digitales-y-reducir-comisiones",
-        "image": "https://cdn-3.expansion.mx/dims4/default/7f1c30b/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F1b%2F71%2F8b0dd74a49529fea821addc75c03%2Fabm-prepara-la-campana-mexico-paga-digital.jpeg",
-        "source": "Expansión",
-        "published": "2026-11-27T18:47:11+00:00"
       }
     ],
     "guatemala": [
       {
-        "title": "Calendario lunar diciembre 2026: Fase de la Luna, Superluna de Nochebuena y la lluvia de estrellas",
-        "link": "https://www.prensalibre.com/vida/ciencia/calendario-lunar-diciembre-2026-fase-de-la-luna-superluna-de-nochebuena-y-la-lluvia-de-estrellas/",
-        "image": null,
-        "source": "Prensa Libre — Economía",
-        "published": "2026-11-27T20:31:46+00:00"
-      },
-      {
-        "title": "Caso COG: Juez suma tres delitos a exdirectivos en rebeldía y buscan establecer si dos salieron del país",
-        "link": "https://www.prensalibre.com/guatemala/justicia/caso-cog-juez-suma-tres-delitos-a-exdirectivos-en-rebeldia-y-buscan-establecer-si-dos-salieron-del-pais-breaking/",
-        "image": null,
-        "source": "Prensa Libre — Economía",
-        "published": "2026-11-27T20:08:34+00:00"
-      },
-      {
-        "title": "Shakira en Guatemala 2027: agotan las entradas de preventa y habilitan la venta general para el concierto del 23 de enero",
-        "link": "https://www.prensalibre.com/vida/escenario/shakira-en-guatemala-2027-agotan-las-entradas-de-preventa-y-habilitan-la-venta-general-para-el-concierto-del-23-de-enero/",
-        "image": null,
-        "source": "Prensa Libre — Economía",
-        "published": "2026-11-27T20:00:00+00:00"
-      },
-      {
-        "title": "Estos son los 97 proyectos en el Presupuesto 2027 que podrían implicar riesgos de corrupción",
-        "link": "https://lahora.gt/lh-economia/mherrera/2026/11/27/estos-son-los-97-proyectos-en-el-presupuesto-2027-que-podrian-implicar-riesgos-de-corrupcion/",
+        "title": "Fuerte terremoto sacude Los Ángeles y autoridades responden estratégicamente",
+        "link": "https://lahora.gt/internacionales/esmith/2026/11/28/fuerte-terremoto-sacude-los-angeles-y-autoridades-responden-estrategicamente/",
         "image": null,
         "source": "La Hora",
-        "published": "2026-11-27T19:56:25+00:00"
+        "published": "2026-11-28T19:01:13+00:00"
       },
       {
-        "title": "Recargas desde cualquier parte del mundo de manera fácil y rápida",
-        "link": "https://www.prensalibre.com/economia/vida-empresarial/recargas-desde-cualquier-parte-del-mundo-de-manera-facil-y-rapida/",
+        "title": "EN VIVO | Real Madrid vs. Alavés: siga el minuto a minuto de la jornada 14 de LaLiga",
+        "link": "https://www.prensalibre.com/deportes/futbol-internacional/en-vivo-real-madrid-vs-alaves-siga-el-minuto-a-minuto-de-la-jornada-14-de-laliga-breaking/",
         "image": null,
         "source": "Prensa Libre — Economía",
-        "published": "2026-11-27T19:48:52+00:00"
+        "published": "2026-11-28T19:00:00+00:00"
       },
       {
-        "title": "Céline Dion celebra su regreso a los escenarios con un emotivo mensaje de Acción de Gracias",
-        "link": "https://www.prensalibre.com/vida/escenario/celine-dion-celebra-su-regreso-a-los-escenarios-con-un-emotivo-mensaje-de-accion-de-gracias/",
+        "title": "Emetra prevé la circulación de hasta 3 millones de vehículos en la capital por temporada alta de actividades navideñas y comerciales",
+        "link": "https://www.prensalibre.com/guatemala/comunitario/emetra-preve-la-circulacion-de-hasta-3-millones-de-vehiculos-en-la-capital-por-temporada-alta-de-actividades-navidenas-y-comerciales/",
         "image": null,
         "source": "Prensa Libre — Economía",
-        "published": "2026-11-27T19:30:39+00:00"
+        "published": "2026-11-28T18:57:47+00:00"
       },
       {
-        "title": "Alcalde de Cobán pide al presidente vetar el presupuesto 2027 por baja asignación al municipio",
-        "link": "https://lahora.gt/nacionales/kjordan/2026/11/27/alcalde-de-coban-pide-al-presidente-vetar-el-presupuesto-2027-por-baja-asignacion-al-municipio/",
+        "title": "Vendrán cantos de sirena",
+        "link": "https://lahora.gt/editorial/editoriallahora/2026/11/28/vendran-cantos-de-sirena/",
         "image": null,
         "source": "La Hora",
-        "published": "2026-11-27T19:26:08+00:00"
+        "published": "2026-11-28T18:56:31+00:00"
       },
       {
-        "title": "“Ni EE.UU. llegó tan lejos”: por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU sobre los territorios palestinos",
-        "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/ni-ee-uu-llego-tan-lejos-por-que-costa-rica-le-impidio-la-entrada-al-pais-a-francesca-albanese-relatora-especial-de-la-onu-sobre-los-territorios-palestinos/",
+        "title": "Aceptación la posible estrategia de Roxana Baldetti para librarse del caso Cooptación del Estado",
+        "link": "https://lahora.gt/nacionales/sosegueda/2026/11/28/aceptacion-la-posible-estrategia-de-roxana-baldetti-para-librarse-del-caso-cooptacion-del-estado/",
+        "image": null,
+        "source": "La Hora",
+        "published": "2026-11-28T18:33:56+00:00"
+      },
+      {
+        "title": "TSE publica requisitos para interesados en formar Juntas Departamentales Electorales",
+        "link": "https://lahora.gt/nacionales/sosegueda/2026/11/28/tse-publica-requisitos-para-interesados-en-formar-juntas-departamentales-electorales/",
+        "image": null,
+        "source": "La Hora",
+        "published": "2026-11-28T18:28:34+00:00"
+      },
+      {
+        "title": "Mingob entrega cascos y kits en inicio de campaña nacional \"Súmate a la seguridad vial\"",
+        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/mingob-entrega-cascos-y-kits-en-inicio-de-campana-nacional-sumate-a-la-seguridad-vial/",
+        "image": null,
+        "source": "Diario de Centroamérica",
+        "published": "2026-11-28T18:28:27+00:00"
+      },
+      {
+        "title": "Cómo rezar la corona de Adviento 2026: oraciones para cada domingo",
+        "link": "https://www.prensalibre.com/vida/salud-y-familia/como-rezar-la-corona-de-adviento-2026-oraciones-para-cada-domingo/",
         "image": null,
         "source": "Prensa Libre — Economía",
-        "published": "2026-11-27T18:39:57+00:00"
+        "published": "2026-11-28T18:13:42+00:00"
       },
       {
-        "title": "Mingob: Hincapié Lorenzana no posee orden de extradición y se encuentra hospitalizado",
-        "link": "https://lahora.gt/nacionales/la-hora/2026/11/27/mingob-hincapie-lorenzana-no-posee-orden-de-extradicion-y-se-encuentra-hospitalizado/",
-        "image": null,
-        "source": "La Hora",
-        "published": "2026-11-27T18:34:54+00:00"
-      },
-      {
-        "title": "El DCA está en Interfer 2026",
-        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/el-dca-esta-en-interfer-2026/",
+        "title": "Última jornada define hoy a semifinalistas y el último cupo a la fiesta grande",
+        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/ultima-jornada-define-hoy-a-semifinalistas-y-el-ultimo-cupo-a-la-fiesta-grande/",
         "image": null,
         "source": "Diario de Centroamérica",
-        "published": "2026-11-27T18:34:39+00:00"
+        "published": "2026-11-28T18:00:00+00:00"
       },
       {
-        "title": "Caso Los Calavera: juez ordena investigar a fiscalía por ausentarse de audiencia",
-        "link": "https://www.prensalibre.com/guatemala/justicia/caso-los-calavera-juez-ordena-investigar-a-fiscalia-por-ausentarse-de-audiencia-breaking/",
+        "title": "La cena de Acción de Gracias desafía la inflación: hoy requiere menos trabajo que hace 40 años",
+        "link": "https://lahora.gt/lh-economia/esmith/2026/11/28/la-cena-de-accion-de-gracias-desafia-la-inflacion-hoy-requiere-menos-trabajo-que-hace-40-anos/",
+        "image": null,
+        "source": "La Hora",
+        "published": "2026-11-28T17:34:49+00:00"
+      },
+      {
+        "title": "Bajas temperaturas continuarán este fin de semana",
+        "link": "https://lahora.gt/nacionales/sosegueda/2026/11/28/bajas-temperaturas-continuaran-este-fin-de-semana/",
+        "image": null,
+        "source": "La Hora",
+        "published": "2026-11-28T17:11:48+00:00"
+      },
+      {
+        "title": "Zona 5: Parroquia María Auxiliadora invita a desayuno navideño por una gran causa",
+        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/zona-5-parroquia-maria-auxiliadora-invita-a-desayuno-navideno-por-una-gran-causa/",
+        "image": null,
+        "source": "Diario de Centroamérica",
+        "published": "2026-11-28T17:04:00+00:00"
+      },
+      {
+        "title": "TSE publica los requisitos para integrar las Juntas Electorales Departamentales del 2027",
+        "link": "https://www.prensalibre.com/guatemala/politica/tse-publica-los-requisitos-para-integrar-las-juntas-electorales-del-2027/",
         "image": null,
         "source": "Prensa Libre — Economía",
-        "published": "2026-11-27T18:23:45+00:00"
+        "published": "2026-11-28T17:03:45+00:00"
       },
       {
-        "title": "Frío en Guatemala: cinco albergues funcionan para atender a personas vulnerables",
-        "link": "https://lahora.gt/nacionales/ypena/2026/11/27/frio-en-guatemala-cinco-albergues-funcionan-para-atender-a-personas-vulnerables/",
+        "title": "Nueva York retoma desfile de Acción de Gracias tras histórico aplazamiento por mal tiempo",
+        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/nueva-york-retoma-desfile-de-accion-de-gracias-tras-historico-aplazamiento-por-mal-tiempo/",
         "image": null,
-        "source": "La Hora",
-        "published": "2026-11-27T18:22:53+00:00"
+        "source": "Diario de Centroamérica",
+        "published": "2026-11-28T16:48:43+00:00"
       },
       {
-        "title": "Casa Camporal: el desarrollo residencial que comienza a tomar forma en Escuintla",
-        "link": "https://www.prensalibre.com/economia/vida-empresarial/casa-camporal-el-desarrollo-residencial-que-comienza-a-tomar-forma-en-escuintla/",
+        "title": "A 10 años de la tragedia del Chapecoense: qué fue de los sobrevivientes y qué sigue abierto en la justicia",
+        "link": "https://www.prensalibre.com/deportes/futbol-internacional/a-10-anos-de-la-tragedia-del-chapecoense-que-fue-de-los-sobrevivientes-y-que-sigue-abierto-en-la-justicia-breaking/",
         "image": null,
         "source": "Prensa Libre — Economía",
-        "published": "2026-11-27T18:14:04+00:00"
+        "published": "2026-11-28T16:22:26+00:00"
       },
       {
-        "title": "PMT dará cobertura a 75 centros comerciales y otros puntos por actividades de fin de semana",
-        "link": "https://lahora.gt/nacionales/hgodinez/2026/11/27/pmt-dara-cobertura-a-75-centros-comerciales-y-otros-puntos-por-actividades-de-fin-de-semana/",
-        "image": null,
-        "source": "La Hora",
-        "published": "2026-11-27T18:02:32+00:00"
-      },
-      {
-        "title": "Bukele afirma que la economía de El Salvador superará la de Guatemala, Honduras y Nicaragua",
-        "link": "https://lahora.gt/internacionales/amtorres/2026/11/27/bukele-afirma-que-la-economia-de-el-salvador-superara-la-de-guatemala-honduras-y-nicaragua/",
-        "image": null,
-        "source": "La Hora",
-        "published": "2026-11-27T17:54:55+00:00"
-      },
-      {
-        "title": "Mintrab reconoce a 169 empresas por Buenas Prácticas Laborales",
-        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/mintrab-reconoce-a-169-empresas-por-buenas-practicas-laborales/",
+        "title": "La Guía de cine",
+        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/la-guia-de-cine-32/",
         "image": null,
         "source": "Diario de Centroamérica",
-        "published": "2026-11-27T17:12:15+00:00"
+        "published": "2026-11-28T16:00:00+00:00"
       },
       {
-        "title": "La retirada de \"la leyenda\" Marc Márquez conmociona al mundo del deporte y la política",
-        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/la-retirada-de-la-leyenda-marc-marquez-conmociona-al-mundo-del-deporte-y-la-politica/",
+        "title": "Messi y el Inter Miami quedan fuera de los playoffs de la MLS tras caer 1-0 ante el Columbus",
+        "link": "https://www.prensalibre.com/deportes/futbol-internacional/messi-y-el-inter-miami-quedan-fuera-de-los-playoffs-de-la-mls-tras-caer-1-0-ante-el-columbus-breaking/",
         "image": null,
-        "source": "Diario de Centroamérica",
-        "published": "2026-11-27T16:42:48+00:00"
+        "source": "Prensa Libre — Economía",
+        "published": "2026-11-28T15:11:00+00:00"
       },
       {
-        "title": "Tres clubes de la Premier quieren la venta del Manchester City",
-        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/tres-clubes-de-la-premier-quieren-la-venta-del-manchester-city/",
+        "title": "Avanzan 19 en la elección de relatores de la OPT",
+        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/avanzan-19-en-la-eleccion-de-relatores-de-la-opt/",
         "image": null,
         "source": "Diario de Centroamérica",
-        "published": "2026-11-27T16:29:06+00:00"
+        "published": "2026-11-28T15:00:00+00:00"
       },
       {
-        "title": "Escribe, talla y pone en escena sus mundos",
-        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/escribe-talla-y-poneen-escena-sus-mundos/",
+        "title": "El Tribunal del Mar rechaza el reclamo de Argentina para frenar Sea Lion, el proyecto petrolero británico en las islas Malvinas/Falklands",
+        "link": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/el-tribunal-del-mar-rechaza-el-reclamo-de-argentina-para-frenar-sea-lion-el-proyecto-petrolero-britanico-en-las-islas-malvinas-falklands/",
         "image": null,
-        "source": "Diario de Centroamérica",
-        "published": "2026-11-27T12:00:00+00:00"
+        "source": "Prensa Libre — Economía",
+        "published": "2026-11-28T14:08:01+00:00"
       },
       {
-        "title": "Presidente anunció veto contra presupuesto aprobado para 2027",
-        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/presidente-anuncio-veto-contra-presupuesto-aprobado-para-2027/",
+        "title": "Apertura 2026: la última jornada define clasificados, semifinalistas y al líder",
+        "link": "https://www.prensalibre.com/deportes/futbol-nacional/apertura-2026-ultima-jornada-define-clasificados-semifinalistas-y-lider-breaking/",
         "image": null,
-        "source": "Diario de Centroamérica",
-        "published": "2026-11-27T06:59:00+00:00"
+        "source": "Prensa Libre — Economía",
+        "published": "2026-11-28T13:00:00+00:00"
       }
     ],
     "elsalvador": [
       {
-        "title": "El precio del petróleo cae y se mantiene la expectativa por exceso de oferta",
-        "link": "https://diarioelsalvador.com/dedinero/el-precio-del-petroleo-cae-y-se-mantiene-la-expectativa-por-exceso-de-oferta/881273/",
+        "title": "«El Salvador tiene una cultura de rock muy grande y muy buenos músicos»: Andrés Giménez, vocalista de A.N.I.M.A.L.",
+        "link": "https://diarioelsalvador.com/dediversion/el-salvador-tiene-una-cultura-de-rock-muy-grande-y-muy-buenos-musicos-andres-gimenez-vocalista-de-a-n-i-m-a-l/881583/",
         "image": null,
         "source": "Diario El Salvador",
-        "published": "2026-11-27T20:40:54+00:00"
+        "published": "2026-11-28T19:26:48+00:00"
       },
       {
-        "title": "Autoridades han capturado a 50 traficantes de drogas en dos meses",
-        "link": "https://diarioelsalvador.com/depais/autoridades-han-capturado-a-50-traficantes-de-drogas-en-dos-meses/881265/",
+        "title": "Sigue la cosecha de oro para Ivonne Nóchez en Guatemala",
+        "link": "https://diarioelsalvador.com/dedeportes/sigue-la-cosecha-de-oro-para-ivonne-nochez-en-guatemala/881597/",
         "image": null,
         "source": "Diario El Salvador",
-        "published": "2026-11-27T20:01:19+00:00"
+        "published": "2026-11-28T19:24:09+00:00"
       },
       {
-        "title": "Cientos de miles de personas sin electricidad en EE. UU. tras tormenta de Acción de Gracias",
-        "link": "https://diarioelsalvador.com/deplaneta/cientos-de-miles-de-personas-sin-electricidad-en-ee-uu-tras-tormenta-de-accion-de-gracias/881250/",
+        "title": "El Fuerte San Francisco anunció a sus primeras bajas",
+        "link": "https://diarioelsalvador.com/dedeportes/el-fuerte-san-francisco-anuncio-a-sus-primeras-bajas/881599/",
         "image": null,
         "source": "Diario El Salvador",
-        "published": "2026-11-27T19:53:28+00:00"
+        "published": "2026-11-28T19:19:08+00:00"
       },
       {
-        "title": "UTEC suma Coursera for Campus a su formación académica",
-        "link": "https://diarioelsalvador.com/depais/utec-suma-coursera-for-campus-a-su-formacion-academica/881249/",
+        "title": "Sismo de 5.0 impacta Los Ángeles este sábado",
+        "link": "https://diarioelsalvador.com/deplaneta/sismo-de-5-0-impacta-los-angeles-este-sabado/881593/",
         "image": null,
         "source": "Diario El Salvador",
-        "published": "2026-11-27T19:46:31+00:00"
+        "published": "2026-11-28T18:52:03+00:00"
       },
       {
-        "title": "Acción Ciudadana evalúa 18 proyectos de obra pública y alerta sobre opacidad",
-        "link": "https://www.eldiariodehoy.com/noticias/nacionales/accion-ciudadana-opacidad-transparencia-obras/101980/2026/",
+        "title": "Manchester United sufre nueva humillación en estreno de Pochettino en Old Trafford",
+        "link": "https://diarioelsalvador.com/dedeportes/manchester-united-sufre-nueva-humillacion-en-estreno-de-pochettino-en-old-trafford/881577/",
+        "image": null,
+        "source": "Diario El Salvador",
+        "published": "2026-11-28T18:14:48+00:00"
+      },
+      {
+        "title": "Lo oculto será gritado desde los tejados",
+        "link": "https://www.eldiariodehoy.com/opinion/lo-oculto-sera-gritado-desde-los-tejados/102107/2026/",
         "image": null,
         "source": "El Diario de Hoy",
-        "published": "2026-11-27T19:45:35+00:00"
+        "published": "2026-11-28T18:05:53+00:00"
       },
       {
-        "title": "Medio Ambiente prevé olas de calor para marzo y abril de 2027",
-        "link": "https://diarioelsalvador.com/depais/medio-ambiente-preve-olas-de-calor-para-marzo-y-abril-de-2027/881245/",
+        "title": "Al menos cuatro muertos al caer bus a abismo tras choque en Honduras",
+        "link": "https://www.eldiariodehoy.com/noticias/internacionales/al-menos-cuatro-muertos-al-caer-bus-a-abismo-tras-choque-en-honduras/102129/2026/",
+        "image": null,
+        "source": "El Diario de Hoy",
+        "published": "2026-11-28T17:58:34+00:00"
+      },
+      {
+        "title": "Turistas internacionales disfrutaron de experiencias culturales en Surf City",
+        "link": "https://diarioelsalvador.com/dediversion/turistas-internacionales-disfrutaron-de-experiencias-culturales-en-surf-city/881571/",
         "image": null,
         "source": "Diario El Salvador",
-        "published": "2026-11-27T19:16:17+00:00"
+        "published": "2026-11-28T17:58:11+00:00"
+      },
+      {
+        "title": "El hambre puede llegar a afectar a 9.2 millones de personas en Centroamérica en el 2027",
+        "link": "https://www.eldiariodehoy.com/noticias/internacionales/el-hambre-puede-llegar-a-afectar-a-9-2-millones-de-personas-en-centroamerica-en-el-2027/102112/2026/",
+        "image": null,
+        "source": "El Diario de Hoy",
+        "published": "2026-11-28T17:55:00+00:00"
+      },
+      {
+        "title": "No se esperan lluvias hoy, sólo vientos de hasta 40 kms/h",
+        "link": "https://www.eldiariodehoy.com/noticias/nacionales/no-se-esperan-lluvias-hoy-solo-vientos-de-hasta-40-kms-h/102121/2026/",
+        "image": null,
+        "source": "El Diario de Hoy",
+        "published": "2026-11-28T16:14:49+00:00"
       },
       {
         "title": "Estas son las estafas digitales más frecuentes durante la temporada navideña",
         "link": "https://www.eldiariodehoy.com/negocios/estas-son-las-estafas-digitales-mas-frecuentes-durante-la-temporada-navidena/101867/2026/",
         "image": null,
         "source": "El Diario de Hoy",
-        "published": "2026-11-27T19:10:48+00:00"
+        "published": "2026-11-28T16:03:35+00:00"
       },
       {
-        "title": "La artista salvadoreña Gothy López publica estudio internacional de neuroestética",
-        "link": "https://www.eldiariodehoy.com/arte-y-cultura/salvadorena-gothy-lopez-publica-estudio-neuroestetica/102011/2026/",
+        "title": "Cómo nació el xuc, el alma musical del Carnaval de San Miguel",
+        "link": "https://www.eldiariodehoy.com/arte-y-cultura/xuc-alma-musical-carnaval-san-miguel/102108/2026/",
         "image": null,
         "source": "El Diario de Hoy",
-        "published": "2026-11-27T19:07:19+00:00"
+        "published": "2026-11-28T16:00:00+00:00"
       },
       {
-        "title": "¿Cómo elegir la pantalla ideal para videojuegos?",
-        "link": "https://diarioelsalvador.com/deinnovacion/como-elegir-la-pantalla-ideal-para-videojuegos/881238/",
-        "image": null,
-        "source": "Diario El Salvador",
-        "published": "2026-11-27T19:02:49+00:00"
-      },
-      {
-        "title": "El Ateneo de El Salvador distingue a cuatro grandes referentes del arte nacional",
-        "link": "https://www.eldiariodehoy.com/arte-y-cultura/ateneo-reconoce-cuatro-referentes-cultura-elsalvador/101999/2026/",
+        "title": "Relatora de ONU sale a México tras negativa de gobierno de Costa Rica a su ingreso",
+        "link": "https://www.eldiariodehoy.com/noticias/internacionales/relatora-de-onu-sale-a-mexico-tras-negativa-de-gobierno-de-costa-rica-a-su-ingreso/102114/2026/",
         "image": null,
         "source": "El Diario de Hoy",
-        "published": "2026-11-27T18:35:29+00:00"
+        "published": "2026-11-28T15:39:43+00:00"
       },
       {
-        "title": "Cómo denunciar ofertas engañosas y exigir derechos en el Black Friday en El Salvador",
-        "link": "https://www.eldiariodehoy.com/noticias/nacionales/como-denunciar-black-friday/101982/2026/",
+        "title": "Super Mario Bros. se cuela en la Navidad de Antiguo Cuscatlán",
+        "link": "https://www.eldiariodehoy.com/fotogalerias/super-mario-bros-toma-la-navidad-en-antiguo-cuscatlan/101972/2026/",
         "image": null,
         "source": "El Diario de Hoy",
-        "published": "2026-11-27T18:09:41+00:00"
-      },
-      {
-        "title": "Disney da la bienvenida a Hexe, su nuevo mundo animado en la gran pantalla",
-        "link": "https://www.eldiariodehoy.com/arte-y-cultura/disney-estrena-filme-animado-hechizo/101981/2026/",
-        "image": null,
-        "source": "El Diario de Hoy",
-        "published": "2026-11-27T17:44:50+00:00"
-      },
-      {
-        "title": "Multan a empresa en San Salvador por colocar contenedores de basura en la acera",
-        "link": "https://www.eldiariodehoy.com/noticias/nacionales/multan-empresa-contenedor-basura/101976/2026/",
-        "image": null,
-        "source": "El Diario de Hoy",
-        "published": "2026-11-27T17:00:00+00:00"
-      },
-      {
-        "title": "Pronóstico del tiempo señala que vientos nortes bajarán durante este viernes",
-        "link": "https://www.eldiariodehoy.com/noticias/nacionales/pronostico-clima-vientos-nortes/101975/2026/",
-        "image": null,
-        "source": "El Diario de Hoy",
-        "published": "2026-11-27T16:11:33+00:00"
+        "published": "2026-11-28T15:11:25+00:00"
       },
       {
         "title": "¿Qué cambia para las microempresas en El Salvador con la reforma aprobada?",
