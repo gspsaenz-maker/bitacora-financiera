@@ -1,13 +1,55 @@
 {
-  "generated_at": "2026-12-06T19:53:49.108185+00:00",
+  "generated_at": "2026-12-08T01:20:41.985517+00:00",
   "sections": {
     "global": [
       {
-        "title": "Slovenians Reject Plan to Ease Tax Burden on Richest Citizens",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
+        "title": "Japan’s Revised Data Show Deeper Contraction on Weaker Exports",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-economic-contraction-confirmed-on-weak-net-exports",
         "image": null,
         "source": "Bloomberg Markets",
-        "published": "2026-12-06T19:26:14+00:00"
+        "published": "2026-12-07T23:56:50+00:00"
+      },
+      {
+        "title": "Latest Oil Market News and Analysis for Dec. 8",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
+        "image": null,
+        "source": "Bloomberg Markets",
+        "published": "2026-12-07T23:03:28+00:00"
+      },
+      {
+        "title": "Asian Stocks Drop on AI Trade Woes, Bitcoin Slides: Markets Wrap",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
+        "image": null,
+        "source": "Bloomberg Markets",
+        "published": "2026-12-07T22:06:56+00:00"
+      },
+      {
+        "title": "Stock markets are tuning out Trump on tariffs",
+        "link": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+        "image": null,
+        "source": "The Economist — Finance",
+        "published": "2026-12-07T21:49:59+00:00"
+      },
+      {
+        "title": "China’s Cheap Money Draws Iron Ore Giant to Panda Bond Market",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-cheap-money-prompts-mining-giant-fortescue-to-sell-bond",
+        "image": null,
+        "source": "Bloomberg Markets",
+        "published": "2026-12-07T21:00:00+00:00"
+      },
+      {
+        "title": "TPG, Canada Pension Fund Buy ParetoHealth in $6.5 Billion Deal",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-07/tpg-said-to-near-6-5-billion-deal-for-paretohealth",
+        "image": null,
+        "source": "Bloomberg Markets",
+        "published": "2026-12-07T18:47:11+00:00"
+      },
+      {
+        "title": "Tata Sons Said to Seek Stake Sale by Group Firms in IPO Plan",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-07/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan",
+        "image": null,
+        "source": "Bloomberg Markets",
+        "published": "2026-12-07T11:29:00+00:00"
       },
       {
         "title": "The stock market has become impossible to value",
@@ -15,41 +57,6 @@
         "image": null,
         "source": "The Economist — Finance",
         "published": "2026-12-06T18:19:02+00:00"
-      },
-      {
-        "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-06/bloomberg-this-weekend-12-6-2026-video",
-        "image": null,
-        "source": "Bloomberg Markets",
-        "published": "2026-12-06T16:43:45+00:00"
-      },
-      {
-        "title": "Wall Street Moves to 23-Hour Trading",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-06/wall-street-moves-to-23-hour-trading-video",
-        "image": null,
-        "source": "Bloomberg Markets",
-        "published": "2026-12-06T15:49:15+00:00"
-      },
-      {
-        "title": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-06/nvidia-ceo-faces-bipartisan-scrutiny-over-china-video",
-        "image": null,
-        "source": "Bloomberg Markets",
-        "published": "2026-12-06T15:41:01+00:00"
-      },
-      {
-        "title": "Advent Calendars Have Become a Holiday Gold Mine",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-06/advent-calendars-have-become-a-holiday-gold-mine-video",
-        "image": null,
-        "source": "Bloomberg Markets",
-        "published": "2026-12-06T15:22:50+00:00"
-      },
-      {
-        "title": "The Secret to Ferrari’s Future",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-06/opinion-the-secret-to-ferrari-s-future-video",
-        "image": null,
-        "source": "Bloomberg Markets",
-        "published": "2026-12-06T15:02:20+00:00"
       },
       {
         "title": "Is AI to blame for the graduate recession?",
@@ -78,57 +85,64 @@
         "image": null,
         "source": "The Economist — Finance",
         "published": "2026-12-02T22:49:25+00:00"
-      },
-      {
-        "title": "China’s communists have too much faith in the stock market",
-        "link": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
-        "image": null,
-        "source": "The Economist — Finance",
-        "published": "2026-12-01T20:29:23+00:00"
       }
     ],
     "wallstreet": [
       {
-        "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-        "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-        "image": "https://images.mktw.net/im-08451814",
+        "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+        "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+        "image": "https://images.mktw.net/im-56866579",
         "source": "MarketWatch Top Stories",
-        "published": "2026-12-06T19:15:00+00:00"
+        "published": "2026-12-08T00:38:00+00:00"
       },
       {
-        "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-        "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-        "image": "https://images.mktw.net/im-61764355",
+        "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+        "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+        "image": "https://images.mktw.net/im-25628055",
         "source": "MarketWatch Top Stories",
-        "published": "2026-12-06T18:41:00+00:00"
+        "published": "2026-12-08T00:27:00+00:00"
       },
       {
-        "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-        "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-        "image": "https://images.mktw.net/im-09380709",
+        "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+        "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+        "image": "https://images.mktw.net/im-80217461",
         "source": "MarketWatch Top Stories",
-        "published": "2026-12-06T18:39:00+00:00"
+        "published": "2026-12-07T23:15:00+00:00"
       },
       {
-        "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
-        "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-        "image": "https://images.mktw.net/im-47129320",
+        "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+        "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+        "image": "https://images.mktw.net/im-49815650",
         "source": "MarketWatch Top Stories",
-        "published": "2026-12-06T18:30:00+00:00"
+        "published": "2026-12-07T21:51:00+00:00"
       },
       {
-        "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-        "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-        "image": "https://images.mktw.net/im-88187690",
+        "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+        "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+        "image": "https://images.mktw.net/im-67672307",
         "source": "MarketWatch Top Stories",
-        "published": "2026-12-06T18:00:00+00:00"
+        "published": "2026-12-07T21:45:00+00:00"
       },
       {
-        "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
-        "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
-        "image": "https://images.mktw.net/im-66599494",
+        "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+        "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+        "image": "https://images.mktw.net/im-35358971",
         "source": "MarketWatch Top Stories",
-        "published": "2026-12-06T17:32:00+00:00"
+        "published": "2026-12-07T21:30:00+00:00"
+      },
+      {
+        "title": "New York Times to acquire film review platform Letterboxd",
+        "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+        "image": null,
+        "source": "CNBC Top News",
+        "published": "2026-12-07T17:15:51+00:00"
+      },
+      {
+        "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+        "link": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+        "image": null,
+        "source": "CNBC Top News",
+        "published": "2026-12-07T11:30:01+00:00"
       },
       {
         "title": "Potential government shutdown could derail holiday travel",
@@ -157,20 +171,6 @@
         "image": null,
         "source": "CNBC Top News",
         "published": "2026-12-03T17:12:30+00:00"
-      },
-      {
-        "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-        "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-        "image": null,
-        "source": "CNBC Top News",
-        "published": "2026-12-03T16:24:42+00:00"
-      },
-      {
-        "title": "Victoria’s Secret to wind down operations of Adore Me brand",
-        "link": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html",
-        "image": null,
-        "source": "CNBC Top News",
-        "published": "2026-12-03T16:03:07+00:00"
       },
       {
         "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
@@ -217,444 +217,444 @@
     ],
     "fintech": [
       {
-        "title": "College Football Playoff Bracket, Matchups & Schedule Released",
-        "link": "https://www.forbes.com/sites/adamzagoria/2026/12/06/college-football-playoff-bracket-matchups--schedule-released/",
-        "image": "https://imageio.forbes.com/specials-images/imageserve/6b15ac73dbc5db739077c81b/0x0.jpg",
+        "title": "Telemundo Debuts ‘La Vida Ideal,’ Its First Original Christmas Movie",
+        "link": "https://www.forbes.com/sites/veronicavillafane/2026/12/07/telemundo-debuts-la-vida-ideal-its-first-original-christmas-movie/",
+        "image": "https://imageio.forbes.com/specials-images/imageserve/6b174b54491f77c60b725ee3/0x0.jpg",
         "source": "Forbes Business",
-        "published": "2026-12-06T19:01:52+00:00"
+        "published": "2026-12-08T00:41:16+00:00"
       },
       {
-        "title": "Today’s Wordle #1997 Hints, Clues And Answer For Monday, December 7",
-        "link": "https://www.forbes.com/sites/erikkain/2026/12/06/wordle-hints-clues-answer-monday-december-7/",
-        "image": "https://imageio.forbes.com/specials-images/imageserve/654ac7d9543b3152d167c85e/0x0.jpg?width=960",
+        "title": "A24, The Studio Behind ‘Euphoria,’ Is Closing In On $5 Billion Valuation",
+        "link": "https://www.forbes.com/sites/desjahaltvater/2026/12/07/a24-the-studio-behind-euphoria-is-closing-in-on-5-billion/",
+        "image": "https://imageio.forbes.com/specials-images/imageserve/6b173f96280ec99716c1f131/0x0.jpg",
         "source": "Forbes Business",
-        "published": "2026-12-06T18:26:32+00:00"
+        "published": "2026-12-07T23:42:18+00:00"
       },
       {
-        "title": "‘Marshals’ Season 2, Episode 9 Release Time: Here’s When The Midseason Finale Airs On CBS And Paramount+",
-        "link": "https://www.forbes.com/sites/erikkain/2026/12/06/marshals-season-2-episode-9-release-time-cbs-paramount-plus/",
-        "image": "https://imageio.forbes.com/specials-images/imageserve/6b14a4bfee8446af94457e11/0x0.jpg?width=960",
+        "title": "Tyrese Haliburton Ramp Up Will Come As Pacers Play Busy, Odd Schedule",
+        "link": "https://www.forbes.com/sites/tonyeast/2026/12/07/tyrese-haliburton-ramp-up-will-come-as-pacers-play-busy-odd-schedule/",
+        "image": "https://imageio.forbes.com/specials-images/imageserve/6b11c772095e3512c0381a73/0x0.jpg",
         "source": "Forbes Business",
-        "published": "2026-12-06T18:15:10+00:00"
+        "published": "2026-12-07T23:23:00+00:00"
       },
       {
-        "title": "Sen. John Kennedy Says Congress Could Axe Lutnick’s Authority Over Export Controls After Nvidia Scandal",
-        "link": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/sen-john-kennedy-says-congress-could-axe-lutnicks-authority-over-export-controls-after-nvidia-scandal/",
-        "image": "https://imageio.forbes.com/specials-images/imageserve/6b15a3452b402cf18b45edb5/0x0.jpg?width=960&precrop=2289%2C1287%2Cx0%2Cy62",
+        "title": "Ayesha Curry Prepares To Make Broadway Debut In ‘Chicago’",
+        "link": "https://www.forbes.com/sites/dominiquefluker/2026/12/07/ayesha-curry-prepares-to-make-broadway-debut-in-chicago/",
+        "image": "https://imageio.forbes.com/specials-images/imageserve/6b173c87e690b7a3c809e272/0x0.jpg",
         "source": "Forbes Business",
-        "published": "2026-12-06T18:05:21+00:00"
+        "published": "2026-12-07T23:11:19+00:00"
       },
       {
-        "title": "Intelligence Bill Raises Concerns Over Backdoor Legalization Of Sports Prediction Markets",
-        "link": "https://www.forbes.com/sites/danielwallach/2026/12/06/intelligence-bill-raises-concerns-over-backdoor-legalization-of-sports-prediction-markets/",
-        "image": "https://imageio.forbes.com/specials-images/imageserve/6b15928e918b63a396fb9b55/0x0.jpg",
+        "title": "2027 Golden Globes: Zendaya And Rashida Jones Make History With Nominations",
+        "link": "https://www.forbes.com/sites/dominiquefluker/2026/12/07/2027-golden-globes-zendaya-and-rashida-jones-make-history-with-nominations/",
+        "image": "https://imageio.forbes.com/specials-images/imageserve/6b17345743931241cd7704e6/0x0.jpg",
         "source": "Forbes Business",
-        "published": "2026-12-06T16:59:12+00:00"
+        "published": "2026-12-07T22:43:05+00:00"
       },
       {
-        "title": "Ella Langley Resets An All-Time Country Record",
-        "link": "https://www.forbes.com/sites/hughmcintyre/2026/12/06/ella-langley-resets-an-all-time-country-record/",
-        "image": "https://imageio.forbes.com/specials-images/imageserve/6b1589a9e25041b63d541518/0x0.jpg?width=960",
+        "title": "Inside An Old-Fashioned New York City Christmas Beyond The Rockefeller Center Tree",
+        "link": "https://www.forbes.com/sites/paulaconway/2026/12/07/inside-an-old-fashioned-new-york-city-christmas-beyond-the-rockefeller-center-tree/",
+        "image": "https://imageio.forbes.com/specials-images/imageserve/6b1729edd90e70096346b2dc/0x0.jpg?width=960&precrop=1064%2C647%2Cx0%2Cy0",
         "source": "Forbes Business",
-        "published": "2026-12-06T16:14:18+00:00"
+        "published": "2026-12-07T22:31:42+00:00"
       },
       {
-        "title": "Weak Jobs Report Unlikely to Derail Fed Rate Hike",
-        "link": "https://gfmag.com/news/weak-jobs-report-unlikely-to-derail-fed-rate-hike/",
+        "title": "World’s Best Private Banks 2027: How AI Is Reshaping Wealth",
+        "link": "https://gfmag.com/banking/worlds-best-private-banks-2027/",
         "image": null,
         "source": "Global Finance Magazine",
-        "published": "2026-12-04T20:25:38+00:00"
+        "published": "2026-12-07T20:09:09+00:00"
       },
       {
-        "title": "Standard Bank’s Ben Mensah on African Wealth Mobility",
-        "link": "https://gfmag.com/award/winner-insights/standard-bank-ben-mensah-wealth-mobility-africa/",
+        "title": "World’s Best Private Bank Awards 2027 | Global Winners",
+        "link": "https://gfmag.com/award/award-winners/worlds-best-private-banks-2027-global-winners/",
         "image": null,
         "source": "Global Finance Magazine",
-        "published": "2026-12-04T14:06:16+00:00"
+        "published": "2026-12-07T17:44:13+00:00"
       },
       {
-        "title": "Global Salon: AI Reshapes Jobs, Growth and US Economy",
-        "link": "https://gfmag.com/economics-policy-regulation/global-salon-ai-reshapes-jobs-growth-and-the-u-s-economy/",
+        "title": "The 23-Hour Market Is Here. Are Public Companies Ready?",
+        "link": "https://gfmag.com/capital-raising-corporate-finance/the-23-hour-market-is-here-are-public-companies-ready/",
         "image": null,
         "source": "Global Finance Magazine",
-        "published": "2026-12-04T06:00:00+00:00"
+        "published": "2026-12-07T17:41:00+00:00"
       },
       {
-        "title": "EU Securitization Reform Gains Momentum",
-        "link": "https://gfmag.com/capital-raising-corporate-finance/eu-securitization-reform-gains-momentum/",
+        "title": "World’s Best Private Bank Awards 2027 | Africa",
+        "link": "https://gfmag.com/award/award-winners/worlds-best-private-banks-2027-africa/",
         "image": null,
         "source": "Global Finance Magazine",
-        "published": "2026-12-04T06:00:00+00:00"
+        "published": "2026-12-07T16:52:34+00:00"
       },
       {
-        "title": "Real-Time Payments: Is Your Treasury Setting the Speed Limit?",
-        "link": "https://gfmag.com/transaction-banking/real-time-payments-is-your-treasury-setting-the-speed-limit/",
+        "title": "World’s Best Private Bank Awards 2027 | Asia-Pacific",
+        "link": "https://gfmag.com/award/award-winners/worlds-best-private-banks-2027-asia-pacific/",
         "image": null,
         "source": "Global Finance Magazine",
-        "published": "2026-12-03T21:52:51+00:00"
+        "published": "2026-12-07T16:16:03+00:00"
       },
       {
-        "title": "EBRD Punches Above Its Weight in Emerging Markets",
-        "link": "https://gfmag.com/banking/ebrd-punches-above-its-weight/",
+        "title": "World’s Best Private Bank Awards 2027 | Caribbean & Central America",
+        "link": "https://gfmag.com/award/award-winners/worlds-best-private-banks-2027-central-america-caribbean/",
         "image": null,
         "source": "Global Finance Magazine",
-        "published": "2026-12-03T06:00:00+00:00"
+        "published": "2026-12-07T15:58:28+00:00"
       }
     ],
     "mexico": [
       {
-        "title": "Muere Rubén Sánchez Manzo, esposo de Xóchitl Gálvez: PAN lamenta fallecimiento",
-        "link": "https://www.elfinanciero.com.mx/nacional/2026/12/06/muere-ruben-sanchez-manzo-esposo-de-xochitl-galvez-pan-lamenta-fallecimiento/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/DutqltFC1vrswE93G_dASMKtBus=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/BIOIWIOMONF4DH6MPHR7G647WU.jpg",
+        "title": "Startups digitales ganan terreno en el México informal",
+        "link": "https://www.elfinanciero.com.mx/bloomberg-businessweek/2026/11/27/startups-digitales-ganan-terreno-en-el-mexico-informal/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/q5QaAourZZbimsj0H8_xgtzKXB4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/MZNVHL575BAWJJIS6BLZP767JU.jpeg",
         "source": "El Financiero",
-        "published": "2026-12-06T19:18:38+00:00"
+        "published": "2026-12-08T01:09:48+00:00"
       },
       {
-        "title": "La dulcería mexicana con raíces italianas que lleva desde los 50 apostando por fabricar sus chocolates en CDMX",
-        "link": "https://expansion.mx/empresas/2026/12/06/laposse-dulceria-mexicana-chocolates-fabrica-cdmx",
-        "image": "https://cdn-3.expansion.mx/dims4/default/12e91ce/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F2e%2F4a%2Fdb19bfd34e61b28a58d0d56ac3c5%2Fla-historia-de-la-marca-mexicana-de-chocolates-que-sigue-fabricando-en-cdmx.jpg",
-        "source": "Expansión",
-        "published": "2026-12-06T19:06:49+00:00"
-      },
-      {
-        "title": "¿Lula tiene cáncer de piel? Esto dijo el presidente de Brasil sobre su estado de salud",
-        "link": "https://www.elfinanciero.com.mx/mundo/2026/12/06/lula-tiene-cancer-de-piel-esto-dijo-el-presidente-de-brasil-sobre-su-estado-de-salud/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/QbWE73f8toSHZBvs50z8zIxnGJ0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QCG4OW32PRCXPJSWJVFMU62IVE.jpg",
+        "title": "Contingencia ambiental: ¿Qué acciones puedes tomar para ayudar a que se vaya la contaminación?",
+        "link": "https://www.elfinanciero.com.mx/cdmx/2026/12/07/contingencia-ambiental-que-acciones-puedes-tomar-para-ayudar-a-que-se-vaya-la-contaminacion/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Ies3KwHXVqjv8wr-Q-vSboVZxW0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/YSZFR7RQ75BT7A4FQFRIGCD77A.jpg",
         "source": "El Financiero",
-        "published": "2026-12-06T19:03:35+00:00"
+        "published": "2026-12-08T01:09:15+00:00"
       },
       {
-        "title": "Pagos millonarios e irregularidades financieras: Nuevos detalles en el caso del Manchester City",
-        "link": "https://www.elfinanciero.com.mx/deportes/2026/12/06/nuevos-detalles-del-caso-del-manchester-city-en-la-premier-league/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/bjP2drZiAG8cAfP3P5WZQrgSEMw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/NPIBHK6LFRBHFLYGUXP63ROKFQ.jpg",
+        "title": "“Tienes un pago pendiente de tu renta”, el nuevo fraude que llega por mensaje SMS en CDMX",
+        "link": "https://expansion.mx/finanzas-personales/2026/12/07/multa-renta-nuevo-fraude-mensaje-sms-cdmx",
+        "image": "https://cdn-3.expansion.mx/dims4/default/99ab363/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb4%2F3d%2F6f94776f45cc99fddfbcad5a0d5b%2Festafas-con-rentas-en-cdmx.jpg",
+        "source": "Expansión",
+        "published": "2026-12-08T00:52:48+00:00"
+      },
+      {
+        "title": "Detienen a colaborador de Andrea Chávez por tráfico de personas; senadora rechaza que sea de su equipo",
+        "link": "https://www.elfinanciero.com.mx/estados/2026/12/07/detienen-a-colaborador-de-andrea-chavez-por-trafico-de-personas-senadora-rechaza-que-sea-de-su-equipo/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/BH9jdTi1_mUx9Z3a1fzEb_N88UY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/M3UXXI2QIZE4XF6HNBKYTIPVAI.jpg",
         "source": "El Financiero",
-        "published": "2026-12-06T19:01:05+00:00"
+        "published": "2026-12-08T00:51:11+00:00"
       },
       {
-        "title": "¡Max Verstappen gana el Gran Premio de Abu Dhabi 2026! ‘Checo’ Pérez termina la temporada sin puntos",
-        "link": "https://www.elfinanciero.com.mx/deportes/2026/12/06/f1-gp-de-abu-dhabi-en-vivo-resultado-como-le-fue-a-checo-perez/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/9SjhCival-4K4PugjJDipXjjQOc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/76XJCDKMHNGYFKWMB4ELVUVB5Y.jpg",
+        "title": "Alertan por prácticas de OMA que ponen en riesgo la modernización del Aeropuerto de Monterrey",
+        "link": "https://www.elfinanciero.com.mx/empresas/2026/12/07/alertan-por-practicas-de-oma-que-ponen-en-riesgo-la-modernizacion-del-aeropuerto-de-monterrey/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/MKd8-ket8LoXcLg6GIXhcdcU4lE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/EXHOPKHPHZE3TPGNCT6ONOPDBU.jpeg",
         "source": "El Financiero",
-        "published": "2026-12-06T18:06:47+00:00"
+        "published": "2026-12-08T00:33:38+00:00"
       },
       {
-        "title": "Operativo en Concordia, Sinaloa: Abaten a 8 agresores y detienen a 2 personas ligadas a Los Chapitos",
-        "link": "https://www.elfinanciero.com.mx/estados/2026/12/06/operativo-en-concordia-sinaloa-abaten-a-8-agresores-y-detienen-a-2-personas-ligadas-a-los-chapitos/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/OCShTgWxQH3tYfWvNZgwCS4aQg0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/73FLLE6VZJCGZLWVASWRG6SVSY.jpeg",
+        "title": "Pronóstico del tipo de cambio ‘salta’ 58 centavos en Encuesta Citi: ¿En cuánto cerrará el peso en 2026?",
+        "link": "https://www.elfinanciero.com.mx/mercados/2026/12/07/pronostico-del-tipo-de-cambio-salta-58-centavos-en-encuesta-citi-en-cuanto-cerrara-el-peso-en-2026/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/4sK1CGIiFAvoBbXEcv0ghvi4qtQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/P4DBN3NUGFEDVPQPXIZ6B5755A.png",
         "source": "El Financiero",
-        "published": "2026-12-06T17:43:16+00:00"
+        "published": "2026-12-08T00:21:32+00:00"
       },
       {
-        "title": "‘Ruso’ Zamogilny pelea con José Ramón Fernández por comentarios sobre exfutbolistas; así inició el pleito",
-        "link": "https://www.elfinanciero.com.mx/deportes/2026/12/06/ruso-zamogilny-pelea-con-jose-ramon-fernandez-por-comentarios-sobre-exfutbolistas-asi-inicio-el-pleito/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/UXS66HndAg1ZTSz01GwC4XP-u7I=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ZLROFHD6JJAA3GLVOL6EGZEOLA.jpg",
+        "title": "‘Ahora te puedes marchar’... por los boletos: Fecha de preventa para los conciertos de Luis Miguel",
+        "link": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/07/conciertos-de-luis-miguel-en-mexico-fechas-de-preventa-y-venta-general-de-boletos-del-tour-2027/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/8yDYRygMQExGX6kHEZLWuVLCZIw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/VMIHEMY4FZETNDLQPAII4L7CJM.jpg",
         "source": "El Financiero",
-        "published": "2026-12-06T17:43:12+00:00"
+        "published": "2026-12-08T00:19:34+00:00"
       },
       {
-        "title": "Van de nuevo, 12 años después: Inician nueva búsqueda de avión de Malaysia Airlines, desaparecido en 2014",
-        "link": "https://www.elfinanciero.com.mx/mundo/2026/12/06/inician-nueva-busqueda-de-avion-de-malaysia-airlines-desaparecido-en-2014/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Ak2_6YaXAVCobqK5dDqD9GYfTow=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/DSRKRBL3EVH2HFSPRJVHMM6JHM.jpg",
+        "title": "Aplazan audiencia de la exalcaldesa de Valle de Bravo Michelle ‘N’; defensa acusa falta de pruebas",
+        "link": "https://www.elfinanciero.com.mx/estados/2026/12/07/aplazan-audiencia-de-la-exalcaldesa-de-valle-de-bravo-michelle-n-defensa-acusa-falta-de-pruebas/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/KqRd0RBU5SOwWBAs0makzxj-qcg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/PMHXOOWVANCU5MQLLBNI7YRU6A.jpg",
         "source": "El Financiero",
-        "published": "2026-12-06T17:05:02+00:00"
+        "published": "2026-12-08T00:05:25+00:00"
       },
       {
-        "title": "‘Tell me why’... tan caro: Lista de precios oficiales para concierto de Backstreet Boys en México",
-        "link": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/06/precios-oficiales-de-los-boletos-para-conciertos-de-backstreet-boys-en-mexico/",
-        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Aw-qJVBrrMIn-gqwH_pjB266lXc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QZHV3FS6RNA6XPECM2TO647WBU.jpg",
+        "title": "A 11 años de su encuentro con ‘El Chapo’, Kate del Castillo gana amparo: Busca reclamar 60 mdd",
+        "link": "https://www.elfinanciero.com.mx/espectaculos/2026/12/07/kate-del-castillo-gana-amparo-para-ser-considerada-victima-en-caso-con-el-chapo-guzman/",
+        "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/nxHPALqAeAmh2603j-b-puyEV2w=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XQBOJVR6BNH5RMFPEONHERB5YE.jpg",
         "source": "El Financiero",
-        "published": "2026-12-06T16:46:06+00:00"
+        "published": "2026-12-07T23:58:42+00:00"
       },
       {
-        "title": "El Ejército de Estados Unidos rompió 60 años sin ejecuciones para fusilar a Nidal Hasan",
-        "link": "https://expansion.mx/mundo/2026/12/05/ejercito-estados-unidos-ejecucion-fusilar-nidal-hasan",
-        "image": "https://cdn-3.expansion.mx/dims4/default/c1e399a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fd0%2F2e%2F3e1242eb4101bee4210aad7ff61f%2Fnidal-hasan-fue-fusilado-este-sabado-5-de-diciembre-en-estados-unidos.jpg",
+        "title": "La SCJN avala el doble IVA a maquilas por productos que nunca salen de México, ¿revés para Samsung?",
+        "link": "https://expansion.mx/economia/2026/12/07/scjn-doble-iva-maquiladoras-compras-retorno-virtual",
+        "image": "https://cdn-3.expansion.mx/dims4/default/cc6ffd6/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F47%2Ff2%2F50f8349a40128feb27bcbd262ec4%2Fscjn-doble-iva-maquiladoras-compras-retorno-virtual.jpeg",
         "source": "Expansión",
-        "published": "2026-12-05T22:07:37+00:00"
+        "published": "2026-12-07T23:30:54+00:00"
       },
       {
-        "title": "ADO obtuvo permiso para vender internet y telefonía móvil durante los próximos 10 años",
-        "link": "https://expansion.mx/empresas/2026/12/05/ado-permiso-ctr-vender-internet-telefonia-movil",
-        "image": "https://cdn-3.expansion.mx/dims4/default/a4cdb93/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F8f%2Fb4%2F8d17148745f4a31a157920bdb761%2Fado-se-suma-a-vender-internet-y-telefonia.png",
+        "title": "Nuevo salario mínimo alcanzará para comprar 20% más de la canasta básica",
+        "link": "https://expansion.mx/economia/2026/12/07/nuevo-salario-minimo-alcanzara-comprar-20-mas-canasta-basica",
+        "image": "https://cdn-3.expansion.mx/dims4/default/f83d998/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ff8%2F01%2Fe9132d7d4ea9a5ed2720310f0b57%2F10-201706061652394-92a4106.jpeg",
         "source": "Expansión",
-        "published": "2026-12-05T20:22:40+00:00"
+        "published": "2026-12-07T23:14:58+00:00"
       },
       {
-        "title": "Mexicano gana el premio de Apple a la mejor app del año para Vision Pro con su museo inmersivo",
-        "link": "https://expansion.mx/tecnologia/2026/12/05/mexicano-gana-premio-apple-museas-app-store-awards-2026",
-        "image": "https://cdn-3.expansion.mx/dims4/default/6ede9ff/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fd4%2Fc5%2F85fcd05241a6afffdea520e9e1d0%2Fmexicano-miguel-garcia-gonzalez-museas-apple-vision-pro-2026.jpg",
+        "title": "La competencia que prometía la reforma energética se enfría y Pemex recupera terreno frente a BP, Shell y Repsol",
+        "link": "https://expansion.mx/empresas/2026/12/07/competencia-reforma-energetica-pemex-recupera-terreno",
+        "image": "https://cdn-3.expansion.mx/dims4/default/0e109d4/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F41%2F2b%2F8007791744ff80ac10cffbe3bf3f%2F4-gasolinera-shell-1034172-salida-mercado-shell-impreso.jpeg",
         "source": "Expansión",
-        "published": "2026-12-05T16:00:42+00:00"
+        "published": "2026-12-07T22:57:16+00:00"
       },
       {
-        "title": "Cómo exprimir tus bocinas Sonos con gestos ocultos, sonido envolvente portátil e integración con ChatGPT",
-        "link": "https://expansion.mx/tecnologia/2026/12/05/trucos-bocinas-sonos-fabric-sonos-27-gestos-surround-chatgpt",
-        "image": "https://cdn-3.expansion.mx/dims4/default/3da8800/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F71%2F25%2F233650c94605913e189840e02f5a%2Fsonos-sacar-maximo-provecho.jpg",
+        "title": "Tabulador de salarios mínimos 2027: Conoce los oficios mejor y peor pagados, según la Conasami",
+        "link": "https://expansion.mx/economia/2026/12/07/tabulador-de-salarios-minimos-2027-conoce-los-oficios-mejor-y-peor-pagados-segun-la-conasami",
+        "image": "https://cdn-3.expansion.mx/dims4/default/6204b35/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F24%2F5d%2F21f372964411b0e1dc6afd3f56ee%2Fsalario-minimo-2027-albanileria.jpeg",
         "source": "Expansión",
-        "published": "2026-12-05T14:00:11+00:00"
+        "published": "2026-12-07T22:25:51+00:00"
       },
       {
-        "title": "El boom de las pizzas y hamburguesas en México acelera las compras de queso a EU",
-        "link": "https://expansion.mx/economia/2026/12/05/mexico-importa-mas-queso-de-eu-pizzas-hamburguesas",
-        "image": "https://cdn-3.expansion.mx/dims4/default/26df264/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F88%2F2d%2Fb08cc3d24c15b9914056fbdcca5d%2Fqueso-estados-unidos-mexico-pizzas-hamburguesas.jpeg",
+        "title": "Si no recibes aguinaldo y trabajas por tu cuenta, estos gastos pueden hundir tus finanzas hasta marzo",
+        "link": "https://expansion.mx/finanzas-personales/2026/12/07/trabajadores-independientes-en-diciembre-sin-aguinaldo",
+        "image": "https://cdn-3.expansion.mx/dims4/default/53ce55c/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fdb%2F8b%2F64afa7a54609b36dbbb5dc21d638%2Ftrabajadores-independientes-en-diciembre-no-reciben-aguinaldo.jpg",
         "source": "Expansión",
-        "published": "2026-12-05T13:00:54+00:00"
+        "published": "2026-12-07T21:58:38+00:00"
       },
       {
-        "title": "Reforma a seguros de gastos médicos implica una triple regulación y elevará costos, advierte la AMIS",
-        "link": "https://expansion.mx/economia/2026/12/04/reforma-a-seguros-de-gastos-medicos-implica-una-triple-regulacion-y-elevara-costos-advierte-la-amis",
-        "image": "https://cdn-3.expansion.mx/dims4/default/342284a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fcc%2F17%2Fefc7b3f6421cb7a8819db3f12d98%2Fseguro-de-gastos-medicos-amis.jpeg",
+        "title": "No te quedes sin dinero en enero: Las claves de expertos para dividir tu aguinaldo entre regalos, deudas y ahorro",
+        "link": "https://expansion.mx/economia/2026/12/07/no-te-quedes-sin-dinero-en-enero-las-claves-de-expertos-para-dividir-tu-aguinaldo-entre-regalos-deudas-y-ahorro",
+        "image": "https://cdn-3.expansion.mx/dims4/default/3e8abec/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fd7%2F89%2F78220a94436e8d6a86e58e228632%2Faguinaldo-2027.jpeg",
         "source": "Expansión",
-        "published": "2026-12-05T01:22:14+00:00"
+        "published": "2026-12-07T21:02:28+00:00"
       },
       {
-        "title": "Gasolinas pagarán el 100% de IEPS; Hacienda confirma subsidio cero y sube la cuota para diésel",
-        "link": "https://expansion.mx/economia/2026/12/04/impuestos-gasolina-diesel-diciembre-shcp",
-        "image": "https://cdn-3.expansion.mx/dims4/default/edeecf0/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fc7%2Fbc%2F6597770f4f39960450d3f10550c0%2F8-ieps-gasolina-566377-aumento-precio-gasolina-impreso-3.jpeg",
+        "title": "¿Cuánto aumentará la pensión del IMSS con la ley 73 en 2027 tras incremento al salario mínimo? Esto es lo que cambia",
+        "link": "https://expansion.mx/finanzas-personales/2026/12/07/aumento-pension-imss-2027-ley-73-salario-minimo",
+        "image": "https://cdn-3.expansion.mx/dims4/default/2d9796a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fa4%2Fdf%2Fecbb295f43d4a61bbe8658a6cec1%2Faumento-de-pension-imss-salario-minimo-2027.jpg",
         "source": "Expansión",
-        "published": "2026-12-05T00:19:03+00:00"
+        "published": "2026-12-07T20:40:11+00:00"
       }
     ],
     "guatemala": [
       {
-        "title": "En medio de estado de sitio, localizan a dos hombres muertos con heridas de bala en Gualán, Zacapa",
-        "link": "https://lahora.gt/nacionales/kjordan/2026/12/06/en-medio-de-estado-de-sitio-localizan-dos-hombres-muertos-con-heridas-de-bala-en-gualan-zacapa-now/",
+        "title": "Muerte de guatemalteco en EE. UU. destapa red de traslado y extorsión a migrantes",
+        "link": "https://lahora.gt/nacionales/jveliz/2026/12/07/muerte-de-guatemalteco-en-ee-uu-destapa-red-de-traslado-y-extorsion-a-migrantes-now/",
         "image": null,
         "source": "La Hora",
-        "published": "2026-12-06T19:50:22+00:00"
+        "published": "2026-12-08T01:14:36+00:00"
       },
       {
-        "title": "Cae extraditable número 50",
-        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/cae-extraditable-numero-50/",
-        "image": null,
-        "source": "Diario de Centroamérica",
-        "published": "2026-12-06T19:33:08+00:00"
-      },
-      {
-        "title": "Otro hecho de violencia deja dos muertos en Zacapa pese al estado de Sitio y los operativos militares",
-        "link": "https://www.prensalibre.com/guatemala/justicia/otro-hecho-de-violencia-deja-dos-muertos-en-zacapa-pese-al-estado-de-sitio-y-los-operativos-militares-breaking/",
-        "image": null,
-        "source": "Prensa Libre — Economía",
-        "published": "2026-12-06T19:26:30+00:00"
-      },
-      {
-        "title": "Kelly Osbourne recuerda a Ozzy con una carta: “Siempre serás mi héroe”",
-        "link": "https://www.prensalibre.com/vida/escenario/kelly-osbourne-recuerda-a-ozzy-con-una-carta-siempre-seras-mi-heroe/",
-        "image": null,
-        "source": "Prensa Libre — Economía",
-        "published": "2026-12-06T19:17:26+00:00"
-      },
-      {
-        "title": "Liga Nacional: así quedan los cruces de las semifinales del Apertura 2026",
-        "link": "https://www.prensalibre.com/deportes/futbol-nacional/liga-nacional-asi-quedan-los-cruces-de-las-semifinales-del-apertura-2026-breaking/",
-        "image": null,
-        "source": "Prensa Libre — Economía",
-        "published": "2026-12-06T19:07:40+00:00"
-      },
-      {
-        "title": "Mixco vence 3-1 a San Pedro y avanza a las semifinales del Apertura 2026",
-        "link": "https://www.prensalibre.com/deportes/futbol-nacional/mixco-vence-3-1-a-san-pedro-y-avanza-a-las-semifinales-del-apertura-2026-breaking/",
-        "image": null,
-        "source": "Prensa Libre — Economía",
-        "published": "2026-12-06T18:53:09+00:00"
-      },
-      {
-        "title": "Mourinho critica la falta de respeto hacia el Real Madrid tras empate con Athletic Club",
-        "link": "https://lahora.gt/secciones-para-ti/deportes/agenciaefe/2026/12/06/mourinho-critica-la-falta-de-respeto-hacia-el-real-madrid-tras-empate-con-athletic-club/",
+        "title": "SICOM completa su equipo técnico y se declara lista para ejercer la defensa de la competencia en Guatemala",
+        "link": "https://lahora.gt/lh-economia/esmith/2026/12/07/sicom-completa-su-equipo-tecnico-y-se-declara-lista-para-ejercer-la-defensa-de-la-competencia-en-guatemala/",
         "image": null,
         "source": "La Hora",
-        "published": "2026-12-06T18:52:30+00:00"
+        "published": "2026-12-08T01:06:04+00:00"
       },
       {
-        "title": "Incautan cinco armas de fuego y mil municiones en Empresa Portuaria Santo Tomás de Castilla",
-        "link": "https://lahora.gt/nacionales/kjordan/2026/12/06/incautan-cinco-armas-de-fuego-y-mil-municiones-en-puerto-barrios-now/",
-        "image": null,
-        "source": "La Hora",
-        "published": "2026-12-06T18:21:08+00:00"
-      },
-      {
-        "title": "Partido Todos proclama a Sergio Madrazo y Emerson García como su binomio presidencial",
-        "link": "https://www.prensalibre.com/guatemala/politica/partido-todos-proclama-a-sergio-madrazo-y-emerson-garcia-como-su-binomio-presidencial/",
+        "title": "“Fue como una ejecución”: Qué dicen los testigos que vieron cómo un hondureño fue baleado por el ICE en Texas",
+        "link": "https://www.prensalibre.com/internacional/fue-como-una-ejecucion-que-dicen-los-testigos-que-vieron-como-un-hondureno-fue-baleado-por-el-ice-en-texas/",
         "image": null,
         "source": "Prensa Libre — Economía",
-        "published": "2026-12-06T18:14:14+00:00"
+        "published": "2026-12-08T01:03:41+00:00"
       },
       {
-        "title": "Operativo Enjambre en México: 138 funcionarios detenidos por vínculos con el crimen organizado",
-        "link": "https://www.prensalibre.com/internacional/operativo-enjambre-en-mexico-138-funcionarios-detenidos-por-vinculos-con-el-crimen-organizado/",
-        "image": null,
-        "source": "Prensa Libre — Economía",
-        "published": "2026-12-06T18:13:50+00:00"
-      },
-      {
-        "title": "Guatemala está presente en la FIL Guadalajara 2026",
-        "link": "https://www.prensalibre.com/vida/escenario/guatemala-esta-presente-en-la-fil-guadalajara-2026/",
-        "image": null,
-        "source": "Prensa Libre — Economía",
-        "published": "2026-12-06T18:01:00+00:00"
-      },
-      {
-        "title": "Trasladan cocaína incautada a embarcación en aguas del Pacífico valorado en Q97.8 millones",
-        "link": "https://lahora.gt/nacionales/kjordan/2026/12/06/trasladan-cocaina-incautada-a-embarcacion-en-aguas-del-pacifico-valorado-en-q97-8-millones-now/",
+        "title": "Gasolinas acumulan bajas de hasta Q12.83 y el diésel Q6.12 tras subsidio y exención de impuestos",
+        "link": "https://lahora.gt/lh-economia/mherrera/2026/12/07/gasolinas-acumulan-bajas-de-hasta-q12-83-y-el-diesel-q6-12-tras-subsidio-y-exencion-de-impuestos-now/",
         "image": null,
         "source": "La Hora",
-        "published": "2026-12-06T17:52:54+00:00"
+        "published": "2026-12-08T01:00:25+00:00"
       },
       {
-        "title": "Dos menores son hospitalizados tras quedar debajo de un autobús en San Juan Sacatepéquez",
-        "link": "https://lahora.gt/nacionales/kjordan/2026/12/06/dos-menores-son-hospitalizados-tras-quedar-debajo-de-un-autobus-en-san-juan-sacatepequez/",
-        "image": null,
-        "source": "La Hora",
-        "published": "2026-12-06T17:36:06+00:00"
-      },
-      {
-        "title": "Extraditable por coyotaje es capturado este domingo en Escuintla; PNC suma 50 detenidos en 2026",
-        "link": "https://lahora.gt/nacionales/la-hora/2026/12/06/extraditable-por-coyotaje-es-capturado-este-domingo-en-escuintla-pnc-suma-50-detenidos-en-2026-now/",
-        "image": null,
-        "source": "La Hora",
-        "published": "2026-12-06T17:28:37+00:00"
-      },
-      {
-        "title": "Carrera 5k, Yo soy prevención",
-        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/carrera-5k-yo-soy-prevencion/",
-        "image": null,
-        "source": "Diario de Centroamérica",
-        "published": "2026-12-06T17:24:02+00:00"
-      },
-      {
-        "title": "El Real Madrid rescata un empate 1-1 ante el Athletic con diez jugadores",
-        "link": "https://www.prensalibre.com/deportes/futbol-internacional/el-real-madrid-rescata-un-empate-1-1-ante-el-athletic-con-diez-jugadores-breaking/",
+        "title": "Sicom completa nombramiento de sus cuatro intendentes antes de la entrada en vigor de la segunda fase de la Ley de Competencia",
+        "link": "https://www.prensalibre.com/economia/sicom-completa-nombramiento-de-sus-cuatro-intendentes-antes-de-la-entrada-en-vigor-de-la-segunda-fase-de-la-ley-de-competencia/",
         "image": null,
         "source": "Prensa Libre — Economía",
-        "published": "2026-12-06T17:15:00+00:00"
+        "published": "2026-12-08T01:00:00+00:00"
       },
       {
-        "title": "PNC reporta 933 capturas y el decomiso de 78 armas durante una semana",
-        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/pnc-reporta-933-capturas-y-el-decomiso-de-78-armas-durante-una-semana/",
+        "title": "Mindef confirma 119 detenidos durante estado de sitio y reconoce presuntos nexos de algunos capturados con el crimen organizado",
+        "link": "https://www.prensalibre.com/guatemala/politica/mindef-confirma-119-detenidos-durante-estado-de-sitio-y-reconoce-presuntos-nexos-de-algunos-capturados-con-el-crimen-organizado/",
         "image": null,
-        "source": "Diario de Centroamérica",
-        "published": "2026-12-06T15:45:47+00:00"
+        "source": "Prensa Libre — Economía",
+        "published": "2026-12-08T01:00:00+00:00"
       },
       {
-        "title": "Manos guatemaltecas visten la Navidad",
-        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/manos-guatemaltecas-visten-la-navidad/",
+        "title": "Grupo Hunahpú se presentará en el Palacio Nacional de la Cultura",
+        "link": "https://www.prensalibre.com/vida/escenario/grupo-hunahpu-se-presentara-en-el-palacio-nacional-de-la-cultura/",
         "image": null,
-        "source": "Diario de Centroamérica",
-        "published": "2026-12-06T13:00:00+00:00"
+        "source": "Prensa Libre — Economía",
+        "published": "2026-12-08T01:00:00+00:00"
       },
       {
-        "title": "Gobierno entrega estipendio a 652 comadronas",
-        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/gobierno-entrega-estipendio-a-652-comadronas/",
+        "title": "Galería quema del diablo",
+        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/galeria-quema-del-diablo/",
         "image": null,
         "source": "Diario de Centroamérica",
-        "published": "2026-12-06T12:00:00+00:00"
+        "published": "2026-12-08T00:56:06+00:00"
       },
       {
-        "title": "PNC da otro golpe al narcotráfico y decomisa 618 paquetes de cocaína",
-        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/pnc-da-otro-golpe-al-narcotrafico-y-decomisa-618-paquetes-de-cocaina/",
+        "title": "DGAC y Municipalidad de Poptún firman convenio para fortalecer el aeródromo y la conectividad aérea",
+        "link": "https://lahora.gt/nacionales/ypena/2026/12/07/dgac-y-municipalidad-de-poptun-firman-convenio-para-fortalecer-el-aerodromo-y-la-conectividad-aerea-now/",
+        "image": null,
+        "source": "La Hora",
+        "published": "2026-12-08T00:52:57+00:00"
+      },
+      {
+        "title": "Muerte de guatemalteco en el desierto deriva en la captura de tres presuntos coyotes requeridos por Estados Unidos",
+        "link": "https://www.prensalibre.com/guatemala/justicia/muerte-de-guatemalteco-en-el-desierto-deriva-en-la-captura-de-tres-presuntos-coyotes-requeridos-por-estados-unidos-breaking/",
+        "image": null,
+        "source": "Prensa Libre — Economía",
+        "published": "2026-12-08T00:33:17+00:00"
+      },
+      {
+        "title": "Caso contra Giammattei cae en manos de juez investigado por recibir presuntos sobornos",
+        "link": "https://lahora.gt/investigacion/investigacionlh/2026/12/07/caso-contra-giammattei-cae-en-manos-de-juez-investigado-por-recibir-presuntos-sobornos-now/",
+        "image": null,
+        "source": "La Hora",
+        "published": "2026-12-08T00:29:20+00:00"
+      },
+      {
+        "title": "Cónsul general de Guatemala visita empresas agrícolas en Ontario para atender a trabajadores",
+        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/consul-general-de-guatemala-visita-empresas-agricolas-en-ontario-para-atender-a-trabajadores/",
         "image": null,
         "source": "Diario de Centroamérica",
-        "published": "2026-12-06T01:40:25+00:00"
+        "published": "2026-12-08T00:24:00+00:00"
+      },
+      {
+        "title": "ICE incluye a tres guatemaltecos entre migrantes deportados con antecedentes por distintos delitos",
+        "link": "https://lahora.gt/nacionales/hgodinez/2026/12/07/tres-guatemaltecos-figuran-en-amplia-lista-de-migrantes-deportados-por-ice-condenados-por-delitos-sexuales-en-ee-uu-now/",
+        "image": null,
+        "source": "La Hora",
+        "published": "2026-12-08T00:19:00+00:00"
+      },
+      {
+        "title": "Magdalena compra el ingenio Trinidad: qué incluye la transacción y qué pasará con sus operaciones",
+        "link": "https://www.prensalibre.com/economia/grupo-magdalena-compra-el-ingenio-trinidad-que-incluye-la-transaccion-y-que-pasara-con-sus-operaciones/",
+        "image": null,
+        "source": "Prensa Libre — Economía",
+        "published": "2026-12-07T23:45:39+00:00"
+      },
+      {
+        "title": "Capturan a hombre de 42 años cuando recibía Q5 mil de extorsión en Villa Nueva",
+        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/capturan-a-hombre-de-42-anos-cuando-recibia-q5-mil-de-extorsion-en-villa-nueva/",
+        "image": null,
+        "source": "Diario de Centroamérica",
+        "published": "2026-12-07T23:44:00+00:00"
+      },
+      {
+        "title": "Quema del Diablo en Guatemala: así se vive la tradición que ilumina las calles y anuncia la llegada de la Navidad",
+        "link": "https://www.prensalibre.com/guatemala/comunitario/quema-del-diablo-en-guatemala-asi-se-vive-la-tradicion-que-ilumina-las-calles-y-anuncia-la-llegada-de-la-navidad/",
+        "image": null,
+        "source": "Prensa Libre — Economía",
+        "published": "2026-12-07T23:34:01+00:00"
+      },
+      {
+        "title": "“Mi pobre angelito” llega al Teatro Nacional en pantalla gigante y con orquesta en vivo",
+        "link": "https://www.prensalibre.com/vida/escenario/mi-pobre-angelito-llega-al-teatro-nacional-en-pantalla-gigante-y-con-orquesta-en-vivo/",
+        "image": null,
+        "source": "Prensa Libre — Economía",
+        "published": "2026-12-07T23:20:12+00:00"
+      },
+      {
+        "title": "NASA revela las primeras imágenes inéditas del universo captadas por el telescopio Roman",
+        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/nasa-revela-las-primeras-imagenes-ineditas-del-universo-captadas-por-el-telescopio-roman/",
+        "image": null,
+        "source": "Diario de Centroamérica",
+        "published": "2026-12-07T23:03:52+00:00"
+      },
+      {
+        "title": "PNC refuerza seguridad turística en Chichicastenango y controles ambientales en Suchitepéquez",
+        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/pnc-refuerza-seguridad-turistica-en-chichicastenango-y-controles-ambientales-en-suchitepequez/",
+        "image": null,
+        "source": "Diario de Centroamérica",
+        "published": "2026-12-07T22:04:00+00:00"
+      },
+      {
+        "title": "EE. UU. recuerda el ataque a Pearl Harbor que marcó su entrada a la Segunda Guerra Mundial",
+        "link": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/ee-uu-recuerda-el-ataque-a-pearl-harbor-que-marco-su-entrada-a-la-segunda-guerra-mundial/",
+        "image": null,
+        "source": "Diario de Centroamérica",
+        "published": "2026-12-07T21:15:00+00:00"
       }
     ],
     "elsalvador": [
       {
-        "title": "Avioneta con tres personas a bordo cae al mar frente a la costa de Galicia, en España",
-        "link": "https://diarioelsalvador.com/deplaneta/avioneta-con-tres-personas-a-bordo-cae-al-mar-frente-a-la-costa-de-galicia-en-espana/884363/",
+        "title": "Las chicas de la Selecta U-16 listas para lucirse este martes ante Honduras",
+        "link": "https://diarioelsalvador.com/dedeportes/las-chicas-de-la-selecta-u-16-listas-para-lucirse-este-martes-ante-honduras/884729/",
         "image": null,
         "source": "Diario El Salvador",
-        "published": "2026-12-06T19:30:32+00:00"
+        "published": "2026-12-08T01:10:57+00:00"
       },
       {
-        "title": "Muere hombre chino en Nueva York tras brutal agresión de menores de edad en el metro",
-        "link": "https://www.eldiariodehoy.com/noticias/internacionales/muere-hombre-chino-en-nueva-york-tras-brutal-agresion-de-menores-de-edad-en-el-metro/102898/2026/",
-        "image": null,
-        "source": "El Diario de Hoy",
-        "published": "2026-12-06T18:58:00+00:00"
-      },
-      {
-        "title": "Quincena 25 en El Salvador: ¿cuándo se paga y quiénes la recibirán?",
-        "link": "https://www.eldiariodehoy.com/noticias/nacionales/quincena-25-en-el-salvador-cuando-se-paga-y-quienes-la-recibiran/102199/2026/",
-        "image": null,
-        "source": "El Diario de Hoy",
-        "published": "2026-12-06T17:58:00+00:00"
-      },
-      {
-        "title": "Cinco menores mueren por alud de tierra en Ecuador",
-        "link": "https://diarioelsalvador.com/deplaneta/cinco-menores-mueren-por-alud-de-tierra-en-ecuador/884360/",
+        "title": "Roberto Hernández le pegó al bronce en Brasil",
+        "link": "https://diarioelsalvador.com/dedeportes/roberto-hernandez-le-pego-al-bronce-en-brasil/884715/",
         "image": null,
         "source": "Diario El Salvador",
-        "published": "2026-12-06T17:49:28+00:00"
+        "published": "2026-12-08T00:49:08+00:00"
       },
       {
-        "title": "El Real Madrid empata 1-1 con uno menos en San Mamés y queda a ocho del Barcelona",
-        "link": "https://diarioelsalvador.com/dedeportes/el-real-madrid-empata-1-1-con-uno-menos-en-san-mames-y-queda-a-ocho-del-barcelona/884356/",
+        "title": "Ataco ofrece diversidad de opciones turísticas para esta temporada",
+        "link": "https://diarioelsalvador.com/depais/ataco-ofrece-diversidad-de-opciones-turisticas-para-esta-temporada/884700/",
         "image": null,
         "source": "Diario El Salvador",
-        "published": "2026-12-06T17:43:28+00:00"
+        "published": "2026-12-08T00:16:30+00:00"
       },
       {
-        "title": "Andrea Bocelli debuta en El Salvador y sacude el Mágico González con una gala de ensueño",
-        "link": "https://www.eldiariodehoy.com/arte-y-cultura/andrea-bocelli-concierto-magico-gonzales-elsalvador/102897/2026/",
-        "image": null,
-        "source": "El Diario de Hoy",
-        "published": "2026-12-06T17:11:51+00:00"
-      },
-      {
-        "title": "Salvadoreña Sabrina Ibáñez asume la Federación Ecuestre Internacional con el bienestar equino como prioridad",
-        "link": "https://www.eldiariodehoy.com/deportes/salvadorena-sabrina-ibanez-asume-la-federacion-ecuestre-internacional-con-el-bienestar-equino-como-prioridad/102888/2026/",
-        "image": null,
-        "source": "El Diario de Hoy",
-        "published": "2026-12-06T16:58:00+00:00"
-      },
-      {
-        "title": "«Olvidamos que era una semifinal, nos faltó mentalidad y actitud», Melvin Cartagena",
-        "link": "https://diarioelsalvador.com/dedeportes/olvidamos-que-era-una-semifinal-nos-falto-mentalidad-y-actitud-melvin-cartagena/884351/",
+        "title": "Definidos día, hora y precios de los partidos de vuelta en semis de la Primera",
+        "link": "https://diarioelsalvador.com/dedeportes/definidos-dia-hora-y-precios-de-los-partidos-de-vuelta-en-la-primera/884694/",
         "image": null,
         "source": "Diario El Salvador",
-        "published": "2026-12-06T16:57:20+00:00"
+        "published": "2026-12-08T00:04:59+00:00"
       },
       {
-        "title": "Habit celebra su primer aniversario y promete evolucionar el pilates en Santa Ana",
-        "link": "https://diarioelsalvador.com/decomercio/habit-celebra-su-primer-aniversario-y-promete-evolucionar-el-pilates-en-santa-ana/884342/",
+        "title": "Robo de celulares: así pueden quedar expuestas tus tarjetas y cuentas bancarias",
+        "link": "https://www.eldiariodehoy.com/negocios/robo-de-celulares-asi-pueden-quedar-expuestas-tus-tarjetas-y-cuentas-bancarias/103003/2026/",
+        "image": null,
+        "source": "El Diario de Hoy",
+        "published": "2026-12-08T00:00:00+00:00"
+      },
+      {
+        "title": "Sospechoso de matar a salvadoreña se declara culpable y enfrenta hasta cadena perpetua",
+        "link": "https://www.eldiariodehoy.com/noticias/nacionales/sospechoso-matar-salvadorena-carcel/103023/2026/",
+        "image": null,
+        "source": "El Diario de Hoy",
+        "published": "2026-12-08T00:00:00+00:00"
+      },
+      {
+        "title": "Presupuesto de Salud pasará a $1,493.1 millones con foco en atención y mejora de hospitales",
+        "link": "https://www.eldiariodehoy.com/noticias/nacionales/presupuesto-salud-francisco-alabi/103020/2026/",
+        "image": null,
+        "source": "El Diario de Hoy",
+        "published": "2026-12-07T23:35:24+00:00"
+      },
+      {
+        "title": "Analistas: circunscripción 15 dignifica el derecho político de la diáspora",
+        "link": "https://diarioelsalvador.com/depais/analistas-circunscripcion-15-dignifica-el-derecho-politico-de-la-diaspora/884675/",
         "image": null,
         "source": "Diario El Salvador",
-        "published": "2026-12-06T16:24:38+00:00"
+        "published": "2026-12-07T23:32:41+00:00"
       },
       {
-        "title": "Medio Ambiente prevé domingo caluroso con posibilidad de lluvias en El Salvador",
-        "link": "https://diarioelsalvador.com/depais/medio-ambiente-preve-domingo-caluroso-con-posibilidad-de-lluvias-en-el-salvador/884339/",
+        "title": "General de Equipos cumple 100 años reafirmando liderazgo en maquinaria y compromiso con El Salvador",
+        "link": "https://www.eldiariodehoy.com/negocios/general-de-equipos-cumple-100-anos-reafirmando-liderazgo-en-maquinaria-y-compromiso-con-el-salvador/102721/2026/",
+        "image": null,
+        "source": "El Diario de Hoy",
+        "published": "2026-12-07T23:23:58+00:00"
+      },
+      {
+        "title": "Detienen en la frontera El Poy a presunto pandillero con alerta migratoria",
+        "link": "https://www.eldiariodehoy.com/noticias/nacionales/detienen-frontera-pandillero-pnc/103018/2026/",
+        "image": null,
+        "source": "El Diario de Hoy",
+        "published": "2026-12-07T23:18:47+00:00"
+      },
+      {
+        "title": "Temor a perder sus derechos inquieta a los migrantes en España",
+        "link": "https://www.eldiariodehoy.com/noticias/internacionales/temor-a-perder-sus-derechos-inquieta-a-los-migrantes-en-espana/103014/2026/",
+        "image": null,
+        "source": "El Diario de Hoy",
+        "published": "2026-12-07T23:00:00+00:00"
+      },
+      {
+        "title": "Salvadoreña es acusada de secuestro de niño que cuidaba en Virginia, EE. UU.",
+        "link": "https://www.eldiariodehoy.com/noticias/nacionales/salvadorena-es-acusada-de-secuestro-de-nino-que-cuidaba-en-virginia-ee-uu/103010/2026/",
+        "image": null,
+        "source": "El Diario de Hoy",
+        "published": "2026-12-07T22:58:00+00:00"
+      },
+      {
+        "title": "Embajada de EE. UU. abre convocatoria para becas de intercambios para estudiantes universitarios",
+        "link": "https://diarioelsalvador.com/depais/embajada-de-ee-uu-abre-convocatoria-para-becas-de-intercambios-para-estudiantes-universitarios/884652/",
         "image": null,
         "source": "Diario El Salvador",
-        "published": "2026-12-06T16:17:17+00:00"
+        "published": "2026-12-07T22:36:28+00:00"
       },
       {
-        "title": "El Salvador construirá hospital para adultos por $100 millones provenientes del BID",
-        "link": "https://www.eldiariodehoy.com/noticias/nacionales/el-salvador-construira-hospital-para-adultos-por-100-millones-provenientes-del-bid/102890/2026/",
+        "title": "China pide a EE. UU. que evite los ataques «discriminatorios» tras muerte de inmigrante",
+        "link": "https://www.eldiariodehoy.com/noticias/internacionales/china-muerte-inmigrante-estados-unidos/103009/2026/",
         "image": null,
         "source": "El Diario de Hoy",
-        "published": "2026-12-06T15:58:00+00:00"
-      },
-      {
-        "title": "Dónde votar en 2027: consultá el padrón y cambiá tu centro en el TSE",
-        "link": "https://www.eldiariodehoy.com/noticias/nacionales/donde-votar-en-2027-consulta-el-padron-y-cambia-tu-centro-en-el-tse/102873/2026/",
-        "image": null,
-        "source": "El Diario de Hoy",
-        "published": "2026-12-06T14:58:00+00:00"
-      },
-      {
-        "title": "Cambios de Alianza para 2027, base de 13 jugadores, fichajes, cantera y retornos",
-        "link": "https://www.eldiariodehoy.com/deportes/cambios-alianza-para-2027-fichajes/102701/2026/",
-        "image": null,
-        "source": "El Diario de Hoy",
-        "published": "2026-12-06T14:00:00+00:00"
-      },
-      {
-        "title": "Más deuda, alimentos caros y dificultades para generar empleos en El Salvador",
-        "link": "https://www.eldiariodehoy.com/negocios/mas-deuda-alimentos-caros-y-dificultades-para-generar-empleos-en-el-salvador/102871/2026/",
-        "image": null,
-        "source": "El Diario de Hoy",
-        "published": "2026-12-06T14:00:00+00:00"
+        "published": "2026-12-07T22:00:00+00:00"
       },
       {
         "title": "¿Qué cambia para las microempresas en El Salvador con la reforma aprobada?",
